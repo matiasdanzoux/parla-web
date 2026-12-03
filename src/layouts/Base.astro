@@ -22,6 +22,11 @@ const ruta = Astro.url.pathname.replace(/(\/index)?\.html$/, "").replace(/\/$/, 
 const canonical = new URL(ruta, Astro.site);
 const ogImage = new URL(imagen, Astro.site);
 
+// Navegación visible solo en escritorio (en celular está dentro del menú)
+const navEscritorio = [
+  ["pizzas", "Pizzas"], ["cocina", "Cocina"], ["cafeteria", "Cafetería"],
+  ["bebidas", "Bebidas"], ["postres", "Postres"], ["harinas-alternativas", "Harinas alt."],
+];
 const kickerMenu = (c) => (c.slug === "harinas-alternativas" ? "Y keto" : c.kicker.split(" · ")[0]);
 // Datos que necesita el script del navegador (reservas, cómo llegar, novedades)
 const datosCliente = {
@@ -93,6 +98,12 @@ const datosCliente = {
         )}
         <a class="brand" href="/" aria-label="Parla, ir al inicio" set:html={Logo()} />
       </div>
+      <nav class="topnav" aria-label="La carta">
+        {navEscritorio.map(([slug, nombre]) => (
+          <a href={`/${slug}`} aria-current={ruta === `/${slug}` ? "page" : undefined}>{nombre}</a>
+        ))}
+        <button class="topnav-cta" type="button" data-action="reservar">Reservá</button>
+      </nav>
       <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span></button>
     </header>
     <main id="view">
