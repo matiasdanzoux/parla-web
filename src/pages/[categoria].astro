@@ -55,6 +55,7 @@ const descripcion = `${cat.titulo}: ${cat.lede} Carta y precios de Parla, ${siti
       <section class="group" id={`g-${g.id}`} data-group={g.id}>
         <h2 class="group-title">{g.titulo}</h2>
         {g.nota && <p class="group-note">{g.nota}</p>}
+        {g.imagen && <Foto foto={g.imagen} clase="foto-portada" />}
         {g.imagenes && (
           <div class="fotos-grupo">
             {g.imagenes.map((f) => <Foto foto={f} clase="foto-cuadrada" />)}
