@@ -277,7 +277,8 @@ svg{display:block}
 @media (hover:hover){.next:hover{background:var(--negro);color:var(--blanco)}}
 
 .fab{
-  position:fixed;z-index:25;bottom:calc(16px + env(safe-area-inset-bottom));
+  /* 72px: deja libre la esquina del cartel "Powered by Netlify" (obligatorio en el plan Free) */
+  position:fixed;z-index:25;bottom:calc(72px + env(safe-area-inset-bottom));
   right:max(16px, calc(50vw - var(--col) / 2 + 16px));
   display:flex;align-items:center;gap:8px;padding:13px 18px;border-radius:999px;
   background:var(--pizarra);color:var(--rosa);border:1px solid var(--rosa);
