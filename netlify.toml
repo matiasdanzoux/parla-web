@@ -4,6 +4,8 @@
 
 [build.environment]
   NODE_VERSION = "22"
+  # La dirección del sitio no es secreta: aparece en todas las páginas (canonical, og:image, sitemap)
+  SECRETS_SCAN_OMIT_KEYS = "SITE_URL"
 
 # Cache largo para archivos con hash (CSS, JS)
 [[headers]]
