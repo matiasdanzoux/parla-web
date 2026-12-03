@@ -463,3 +463,8 @@ svg{display:block}
 }
 @media (min-width:1024px){.topnav a{white-space:nowrap}}
 @media (min-width:1024px) and (max-width:1199px){.topnav a{padding:9px 8px;letter-spacing:.1em}.topnav-cta{margin-left:6px}}
+
+/* Espacio al final para que el botón Reservá y el cartel "Powered by Netlify" no tapen el pie ni el botón "siguiente" */
+#view{padding-bottom:72px}
+.is-light #view{padding-bottom:136px}
+@media (min-width:1024px){.is-light #view{padding-bottom:72px}}
