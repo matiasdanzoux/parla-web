@@ -1,0 +1,56 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "22"
+
+# Cache largo para archivos con hash (CSS, JS)
+[[headers]]
+  for = "/_astro/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    Strict-Transport-Security = "max-age=31536000"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Robots y herramientas buscan /sitemap.xml: lo mandamos al real
+[[redirects]]
+  from = "/sitemap.xml"
+  to = "/sitemap-index.xml"
+  status = 301
+
+# URLs viejas de Framer → URLs nuevas en español
+[[redirects]]
+  from = "/pizze"
+  to = "/pizzas"
+  status = 301
+[[redirects]]
+  from = "/cucina"
+  to = "/cocina"
+  status = 301
+[[redirects]]
+  from = "/caffe"
+  to = "/cafeteria"
+  status = 301
+[[redirects]]
+  from = "/bere"
+  to = "/bebidas"
+  status = 301
+[[redirects]]
+  from = "/dolci"
+  to = "/postres"
+  status = 301
+[[redirects]]
+  from = "/harinas"
+  to = "/harinas-alternativas"
+  status = 301

@@ -1,0 +1,1515 @@
+{
+ "badges": {
+  "compartir": "Para compartir",
+  "veggie": "Veggie",
+  "keto": "Keto",
+  "alt": "Harinas alternativas",
+  "demora": "Demora 30'",
+  "casa": "Della casa"
+ },
+ "categorias": [
+  {
+   "slug": "pizzas",
+   "frase": "Pizzas a mano en Río Cuarto",
+   "titulo": "Le Pizze",
+   "kicker": "Pizzas",
+   "grabado": "pizza",
+   "lede": "Hechas 100% a mano y al horno de barro, como en casa de la nonna.",
+   "avisos": [
+    "Nuestras pizzas: mezcla de harinas y mínimo 48h de leudado natural. Una masa más sana y liviana."
+   ],
+   "grupos": [
+    {
+     "id": "clasicas",
+     "titulo": "Clásicas",
+     "items": [
+      {
+       "n": "Mozzarella",
+       "d": "Salsa de tomates, mozzarella y olivas verdes",
+       "pp": 2300,
+       "p": 18000,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Nápola",
+       "d": "Salsa de tomates, mozzarella, reggianito, tomate fresco y ajo (opcional)",
+       "pp": 2400,
+       "p": 19000,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Basil",
+       "d": "Salsa de tomates, mozzarella y pesto de albahaca",
+       "p": 18000,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Fugazzeta Bianca",
+       "d": "Mozzarella, reggianito y cebolla blanqueada",
+       "p": 17300,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Fugazzeta Rossa",
+       "d": "Salsa de tomates, mozzarella, reggianito y cebolla blanqueada",
+       "p": 18300,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Especial",
+       "d": "Salsa de tomates, mozzarella, jamón cocido y morrones asados",
+       "p": 21000
+      },
+      {
+       "n": "Adicional doble queso",
+       "p": 5000,
+       "x": 1
+      }
+     ]
+    },
+    {
+     "id": "gourmets",
+     "titulo": "Gourmets",
+     "items": [
+      {
+       "n": "Frutti di Mare",
+       "d": "Salsa de tomates, mozzarella, escabeche de mejillones, berberechos y langostinos salteados con verdeo",
+       "p": 27000,
+       "star": "pizza"
+      },
+      {
+       "n": "Siamo Fuori",
+       "d": "Salsa de tomates, mozzarella y vegetales al wok",
+       "p": 19800,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Mortaletta",
+       "d": "Salsa de tomates, mozzarella, mortadela con pistacho y pesto",
+       "p": 21300,
+       "star": "pizza"
+      },
+      {
+       "n": "Confit de portobellos y cherry",
+       "d": "Salsa de tomates, mozzarella, tomates cherry y portobellos confitados",
+       "p": 21300,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Langostino Diavolo",
+       "d": "Salsa de tomates, mozzarella, langostinos salteados con manteca, paprika y rúcula",
+       "p": 27000
+      }
+     ]
+    },
+    {
+     "id": "preferidas",
+     "titulo": "Preferidas",
+     "items": [
+      {
+       "n": "Rúcula y queso",
+       "d": "Salsa de tomates, mozzarella, hojas de rúcula y gruyere",
+       "p": 22800,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Rúcula y jamón crudo",
+       "d": "Salsa de tomates, mozzarella, hojas de rúcula, jamón crudo y gruyere",
+       "p": 25300
+      },
+      {
+       "n": "Calabresa",
+       "d": "Salsa de tomates, mozzarella y calabresa",
+       "p": 22600
+      },
+      {
+       "n": "Fugazzeta Azzurro",
+       "d": "Salsa de tomates, mozzarella, queso azul y cebolla blanqueada",
+       "p": 20200,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Provolone y hongos",
+       "d": "Salsa de tomates, mozzarella, provolone y portobellos frescos",
+       "p": 23200,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Panceta y verdeo",
+       "d": "Salsa de tomates, mozzarella y panceta ahumada con verdeo salteado",
+       "p": 21600
+      },
+      {
+       "n": "Triquesa",
+       "d": "Salsa de tomates, mozzarella, gruyere, provolone y olivas negras",
+       "p": 21400,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Zio Carry",
+       "d": "Salsa de tomates, mozzarella, jamón, palmitos, pimientos asados al rescoldo, olivas negras y salsa golf (huevo duro opcional)",
+       "p": 22800
+      },
+      {
+       "n": "Blas Armando",
+       "d": "Salsa de tomates, mozzarella, tiras de panceta ahumada y huevos frescos al horno",
+       "p": 24000
+      },
+      {
+       "n": "Brasilera",
+       "d": "Salsa de tomates, mozzarella, jamón, ananá y azúcar negra",
+       "p": 22900
+      },
+      {
+       "n": "Azzurro",
+       "d": "Salsa de tomates, mozzarella, queso azul y praliné de frutos secos",
+       "p": 23200,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Anchorena",
+       "d": "Salsa de tomates, mozzarella y filetes de anchoas",
+       "p": 19000
+      },
+      {
+       "n": "Pizzurla picante",
+       "d": "Salsa de tomates, mozzarella, pamplona y ají picante",
+       "p": 22600
+      }
+     ]
+    },
+    {
+     "id": "rellenas",
+     "titulo": "Rellenas",
+     "avisos": [
+      "Pizzas rellenas: demora 30 min"
+     ],
+     "items": [
+      {
+       "n": "Fugazzeta (grande)",
+       "d": "Doble masa, 500 g de mozzarella, provolone, reggianito y 400 g de cebolla dorada al horno",
+       "p": 28300,
+       "b": [
+        "demora",
+        "veggie"
+       ],
+       "star": "pizza"
+      },
+      {
+       "n": "Fugazzeta napolitana",
+       "d": "Doble masa, 500 g de mozzarella, provolone, reggianito, tomate fresco y 400 g de cebolla dorada al horno",
+       "p": 33500,
+       "b": [
+        "demora",
+        "veggie"
+       ]
+      },
+      {
+       "n": "Fugazzeta con jamón",
+       "d": "Doble masa, 500 g de mozzarella, provolone, reggianito, jamón cocido y 400 g de cebolla dorada al horno",
+       "p": 33500,
+       "b": [
+        "demora"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pizzetas-alt",
+     "titulo": "Harinas alternativas",
+     "chip": "Harinas alt.",
+     "nota": "Pizzetas de harinas alternativas",
+     "alt": true,
+     "items": [
+      {
+       "n": "Pizzeta mix de harinas",
+       "d": "Harinas de arroz, mandioca, almidón de maíz y sarraceno · salsa de tomates, mozzarella y olivas verdes",
+       "p": 12000,
+       "b": [
+        "alt",
+        "veggie"
+       ]
+      },
+      {
+       "n": "Pizzeta pan nube keto",
+       "d": "Salsa de tomates, mozzarella y olivas verdes",
+       "p": 9000,
+       "b": [
+        "keto",
+        "veggie"
+       ]
+      },
+      {
+       "h": "Adicionales para pizzetas"
+      },
+      {
+       "n": "Cebolla blanqueada / pesto de albahaca / tomate fresco",
+       "p": 2100,
+       "unit": "c/u",
+       "x": 1
+      },
+      {
+       "n": "Provolone y hongos / triquesa / rúcula y queso gruyere / rúcula y jamón crudo",
+       "p": 3200,
+       "unit": "c/u",
+       "x": 1
+      },
+      {
+       "n": "Langostinos / frutti di mare",
+       "p": 4300,
+       "unit": "c/u",
+       "x": 1
+      }
+     ]
+    }
+   ],
+   "imagen": null
+  },
+  {
+   "slug": "cocina",
+   "frase": "Cocina italiana en Río Cuarto",
+   "titulo": "La Cucina",
+   "kicker": "Entradas · pastas · platos",
+   "grabado": "cucina",
+   "lede": "Recetas de familia, fatto in casa. Para la mesa larga y la sobremesa que se estira.",
+   "grupos": [
+    {
+     "id": "entradas",
+     "titulo": "Entradas",
+     "items": [
+      {
+       "n": "Antipasto italiano",
+       "d": "Lomito ahumado, jamón crudo y mortadela con pistacho · queso reggianito, camembert y sfoglia de tomates secos · olivas, porotos encurtidos y paté de hígado · con bastones de focaccia",
+       "p": 28000,
+       "b": [
+        "compartir"
+       ],
+       "star": "pizza"
+      },
+      {
+       "n": "Provoleta rellena",
+       "d": "Con hilos de jamón crudo y pesto de albahaca",
+       "p": 18000
+      },
+      {
+       "n": "Provoleta napolitana",
+       "d": "Con salsa de tomate y chimi de albahaca y ajo (opcional)",
+       "p": 16000,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Dúo de bruschettas",
+       "d": "Langostinos, rúcula, tomates secos y aderezo cremoso · jamón crudo, rúcula, peras asadas y reducción de aceto",
+       "p": 17000
+      },
+      {
+       "n": "Vitel toné",
+       "d": "Láminas de peceto con salsa tonnata, alcaparras y huevo duro",
+       "p": 16000
+      }
+     ]
+    },
+    {
+     "id": "empanadas",
+     "titulo": "Empanadas",
+     "nota": "130 g de relleno",
+     "items": [
+      {
+       "n": "Italiana",
+       "d": "Cremoso de mejillones, jengibre y lima",
+       "p": 6000
+      },
+      {
+       "n": "Porteña",
+       "d": "Entrecot cortado a cuchillo, cebolla y verdeo",
+       "p": 6000
+      },
+      {
+       "n": "Manduca",
+       "d": "Mozzarella, portobellos y verdeo",
+       "p": 5000,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Caprese",
+       "d": "Mozzarella, tomate y pesto de albahaca",
+       "p": 4500,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Popolo",
+       "d": "Mozzarella y jamón cocido",
+       "p": 4500
+      }
+     ]
+    },
+    {
+     "id": "piadinas",
+     "titulo": "Piadinas",
+     "nota": "Masa de trigo de la región de Emilia-Romaña",
+     "items": [
+      {
+       "n": "Piadina caprese",
+       "d": "Mozzarella, tomate, albahaca y aceite de oliva",
+       "p": 13000,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Piadina Emblema",
+       "d": "Peceto, lechuga, huevo duro y salsa de vitel toné",
+       "p": 18000
+      }
+     ]
+    },
+    {
+     "id": "entrepanes",
+     "titulo": "Entrepanes",
+     "items": [
+      {
+       "n": "Ciabatta de lomo",
+       "d": "Pan italiano con tiras de lomo, cebollas, pimientos asados, mozzarella y papas crujientes",
+       "p": 18000
+      },
+      {
+       "n": "Ciabatta de cerdo",
+       "d": "Pan italiano, cerdo horneado lentamente al romero y limón, desmechado, con rúcula y provolone fundido",
+       "p": 18000
+      },
+      {
+       "n": "Focaccia de jamón crudo",
+       "d": "Pan plano con hierbas, jamón crudo, queso crema, rúcula y tomates asados",
+       "p": 16000
+      },
+      {
+       "n": "Focaccia de hongos",
+       "d": "Pan plano, portobellos, tomates cherry confitados y mozzarella fundida",
+       "p": 16000,
+       "b": [
+        "veggie"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "insalate",
+     "titulo": "Insalate",
+     "items": [
+      {
+       "n": "Amoratta",
+       "d": "Langostinos, palta, hojas verdes, tomates secos, parmesano y aderezo cremoso",
+       "p": 18000
+      },
+      {
+       "n": "Cesare pollo",
+       "d": "Mezcla de lechugas, parmesano, croutones y aderezo especial",
+       "p": 15500
+      },
+      {
+       "n": "Cesare langostinos",
+       "d": "Mezcla de lechugas, parmesano, croutones y aderezo especial",
+       "p": 18000
+      },
+      {
+       "n": "Mediterránea",
+       "d": "Hojas verdes, jamón crudo, lonjas de queso, tomates cherry y olivas",
+       "p": 15500
+      },
+      {
+       "n": "Citadina",
+       "d": "Rúcula, peras asadas, camembert y almendras tostadas con reducción de miel y aceto",
+       "p": 14000,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Italiana vegana",
+       "d": "Tomate seco, hojas verdes, tomates cherry, hummus de garbanzo, olivas negras y cebolla morada",
+       "p": 13000,
+       "b": [
+        "veggie"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "principales",
+     "titulo": "Principales",
+     "nota": "Las guarniciones pueden intercambiarse. Otras guarniciones: arroz cremoso, puré de papa o mixto.",
+     "items": [
+      {
+       "n": "Trucha salmonada grillada",
+       "d": "Con crema suave de limón y vegetales asados",
+       "p": 30000
+      },
+      {
+       "n": "Entrecot grillado",
+       "d": "Con chutney de tomate y albahaca fresca, acompañado de puré rústico",
+       "p": 27000
+      },
+      {
+       "n": "Pollo alla siciliana",
+       "d": "Con tomate fresco, alcaparras y olivas, con ensalada caprese y rúcula",
+       "p": 24000
+      },
+      {
+       "n": "Bondiola",
+       "d": "Con reducción de oporto y manzanas, con cremoso de cabutia asada",
+       "p": 26000
+      }
+     ],
+     "imagenes": [
+      {
+       "src": "/img/entrecot-grillado.webp",
+       "alt": "Entrecot grillado con puré de Parla",
+       "ancho": 800,
+       "alto": 800
+      },
+      {
+       "src": "/img/bondiola.webp",
+       "alt": "Bondiola con salsa y puré de calabaza de Parla",
+       "ancho": 800,
+       "alto": 800
+      },
+      {
+       "src": "/img/trucha-salmonada-grillada.webp",
+       "alt": "Trucha salmonada grillada con vegetales de Parla, Río Cuarto",
+       "ancho": 800,
+       "alto": 800
+      }
+     ]
+    },
+    {
+     "id": "pastas-especiales",
+     "titulo": "Pastas especiales y arroces",
+     "chip": "Pastas especiales",
+     "items": [
+      {
+       "n": "Risotto ai funghi",
+       "d": "Arroz carnaroli cremoso con portobellos frescos y parmesano",
+       "p": 21000,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Risotto frutti di mare",
+       "d": "Con mejillones, berberechos y langostinos",
+       "p": 24000
+      },
+      {
+       "n": "Lasagna tradizionale al forno",
+       "d": "Carne, espinaca, jamón y mozzarella con bolognesa",
+       "p": 21500,
+       "star": "pizza"
+      },
+      {
+       "n": "Canelones de pollo y champiñones",
+       "d": "Con bechamel suave y provolone gratinado",
+       "p": 21000
+      },
+      {
+       "n": "Cintas verdes alla puttanesca",
+       "d": "Tomate, anchoas, alcaparras, olivas negras y un toque de peperoncino",
+       "p": 19500
+      },
+      {
+       "n": "Agnolotti de cabutia asada",
+       "d": "Almendras tostadas y provolone con crema suave de albahaca",
+       "p": 18500,
+       "b": [
+        "veggie"
+       ]
+      },
+      {
+       "n": "Sorrentinos de cordero braseado",
+       "d": "Con salsa de hongos",
+       "p": 22000
+      },
+      {
+       "n": "Tagliatelle al nero con langostinos",
+       "d": "Con lima y jengibre",
+       "p": 23500
+      },
+      {
+       "n": "Agnolotti de carne braseada",
+       "d": "Con manteca de hierbas y parmesano",
+       "p": 19000
+      },
+      {
+       "n": "Malfatti de trucha",
+       "d": "Con crema ligera de bagna cauda",
+       "p": 23500
+      },
+      {
+       "n": "Sorrentinos de jamón y queso",
+       "d": "Con salsa pomodoro y albahaca fresca",
+       "p": 18000
+      },
+      {
+       "n": "Lasagna de vegetales de estación",
+       "d": "Berenjenas, zucchini y zapallo, con filetto y bechamel",
+       "p": 18500,
+       "b": [
+        "veggie"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pastas-clasicas",
+     "titulo": "Pastas clásicas",
+     "nota": "Incluyen salsa a elección: filetto, crema o mixta",
+     "avisos": [
+      "Tallarines de harinas alternativas: elaboración 30 min"
+     ],
+     "items": [
+      {
+       "n": "Tagliatelle frescos",
+       "p": 12500
+      },
+      {
+       "n": "Gnocchi de papa caseros",
+       "p": 12500
+      },
+      {
+       "n": "Ravioli de pollo y vegetales",
+       "p": 18000
+      },
+      {
+       "n": "Tallarines de harinas alternativas",
+       "p": 16000,
+       "b": [
+        "alt",
+        "demora"
+       ]
+      },
+      {
+       "h": "Salsas especiales y extras"
+      },
+      {
+       "n": "Bolognesa, pesto o suave de albahaca",
+       "p": 4000,
+       "x": 1
+      },
+      {
+       "n": "Salsa di funghi o frutti di mare",
+       "p": 7000,
+       "x": 1
+      },
+      {
+       "n": "Gratinado",
+       "p": 3000,
+       "x": 1
+      }
+     ]
+    },
+    {
+     "id": "bambini",
+     "titulo": "Per i bambini",
+     "nota": "Para menores de 12 años",
+     "items": [
+      {
+       "n": "Mini gnocchi o mini tagliatelle",
+       "d": "Con salsa filetto, crema o mixta",
+       "p": 10000
+      },
+      {
+       "n": "Mini ravioles",
+       "d": "Con salsa filetto, crema o mixta",
+       "p": 12000
+      },
+      {
+       "n": "Tiritas de pollo con puré",
+       "p": 13000
+      }
+     ]
+    }
+   ],
+   "reglas": [
+    {
+     "n": "Medio plato",
+     "v": "70% del valor"
+    },
+    {
+     "n": "Plato compartido",
+     "p": 5000
+    },
+    {
+     "n": "Adicional dip del día y panera",
+     "p": 3000
+    }
+   ],
+   "imagen": {
+    "src": "/img/lasagna-y-vino-parla.webp",
+    "alt": "Lasagna al forno con una copa y un vino tinto en una mesa de Parla, Río Cuarto",
+    "ancho": 1600,
+    "alto": 900
+   }
+  },
+  {
+   "slug": "cafeteria",
+   "frase": "Café y desayunos en Río Cuarto",
+   "titulo": "Il Caffè",
+   "kicker": "Cafetería · 8–12:30 / 16–20:30",
+   "grabado": "caffe",
+   "lede": "Desayunos y meriendas con pan casero, medialunas y un buen café. De 8:00 a 12:30 y 16:00 a 20:30.",
+   "grupos": [
+    {
+     "id": "desayunos",
+     "titulo": "Desayunos y meriendas",
+     "chip": "Desayunos",
+     "items": [
+      {
+       "n": "Parla",
+       "d": "Café con leche o té y tostón de palta, huevo y cherry",
+       "p": 15100,
+       "star": "cafe"
+      },
+      {
+       "n": "Rápido",
+       "d": "Jarrito con una medialuna",
+       "p": 4600
+      },
+      {
+       "n": "Clásico con medialunas",
+       "d": "Café con leche o té con dos medialunas",
+       "p": 5800
+      },
+      {
+       "n": "Clásico con tostadas",
+       "d": "Café con leche o té, dos tostadas y 2 dips",
+       "p": 7600
+      },
+      {
+       "n": "Light",
+       "d": "Café con leche o té, 2 tostadas de pan integral y 2 dips",
+       "p": 7600
+      },
+      {
+       "n": "Americano",
+       "d": "Café con leche o té, 2 tostadas y huevo revuelto con jamón y queso",
+       "p": 11200
+      },
+      {
+       "n": "Keto",
+       "d": "Café con leche o té, pan nube, feta de jamón y queso y dip de queso crema",
+       "p": 9500,
+       "b": [
+        "keto"
+       ]
+      },
+      {
+       "n": "Proteico",
+       "d": "Bowl de yogurt, cereales y frutas",
+       "p": 9300
+      },
+      {
+       "n": "Infantil",
+       "d": "Chocolatada con dos tostaditos de jamón y queso, o cookie",
+       "p": 7600
+      }
+     ]
+    },
+    {
+     "id": "cafeteria",
+     "titulo": "Cafetería",
+     "items": [
+      {
+       "n": "Café / cortado / lágrima",
+       "p": 3900
+      },
+      {
+       "n": "Café jarrito cortado / lágrima",
+       "p": 4000
+      },
+      {
+       "n": "Café doble cortado / lágrima",
+       "p": 4200
+      },
+      {
+       "n": "Té o mate cocido con leche",
+       "p": 4200
+      },
+      {
+       "n": "Té o mate cocido",
+       "p": 4000
+      },
+      {
+       "n": "Té Curate Alma",
+       "p": 4600
+      },
+      {
+       "n": "Chocolatada",
+       "p": 4200
+      },
+      {
+       "n": "Vaso de leche frío o caliente",
+       "p": 4200
+      },
+      {
+       "n": "Vaso de yogurt",
+       "p": 4200
+      },
+      {
+       "n": "Submarino",
+       "p": 5300
+      },
+      {
+       "n": "Cappuccino",
+       "d": "Café, leche y chocolate rallado",
+       "p": 5800
+      },
+      {
+       "n": "Café irlandés",
+       "d": "Café, whisky, crema y canela",
+       "p": 6200
+      },
+      {
+       "n": "Agregado crema / leche vegetal",
+       "p": 900,
+       "x": 1
+      }
+     ]
+    },
+    {
+     "id": "acompanar",
+     "titulo": "Para acompañar",
+     "avisos": [
+      "Mini tarta y torta especial: de jueves a domingo"
+     ],
+     "items": [
+      {
+       "h": "Pastelería"
+      },
+      {
+       "n": "Brownie de chocolate con almendras",
+       "p": 7500
+      },
+      {
+       "n": "Lemonies con frutos rojos",
+       "p": 7500
+      },
+      {
+       "n": "Mini tarta",
+       "d": "De jueves a domingo",
+       "p": 8000
+      },
+      {
+       "n": "Torta especial",
+       "d": "De jueves a domingo",
+       "p": 7500
+      },
+      {
+       "n": "Cookie",
+       "p": 4900
+      },
+      {
+       "n": "Alfajorcitos de maicena (3)",
+       "p": 3300
+      },
+      {
+       "h": "Panificados"
+      },
+      {
+       "n": "Criollo",
+       "p": 600
+      },
+      {
+       "n": "Medialuna",
+       "p": 1100
+      },
+      {
+       "n": "Croissant",
+       "p": 4000
+      },
+      {
+       "n": "Croissant con jamón y queso",
+       "p": 6800
+      },
+      {
+       "n": "Canasta de criollos (7)",
+       "p": 3600
+      },
+      {
+       "n": "Tostada de pan casero (1)",
+       "p": 1100
+      },
+      {
+       "n": "Pan nube keto (1)",
+       "p": 2500,
+       "b": [
+        "keto"
+       ]
+      },
+      {
+       "n": "Pan de almendra keto (1)",
+       "p": 4500,
+       "b": [
+        "keto"
+       ]
+      },
+      {
+       "h": "Salados"
+      },
+      {
+       "n": "Dip / agregado de palta",
+       "p": 3000
+      },
+      {
+       "n": "Omelette de jamón y queso",
+       "p": 13500
+      },
+      {
+       "n": "Huevos revueltos con jamón y queso",
+       "p": 6000
+      },
+      {
+       "n": "Jamón y queso (1 de cada)",
+       "p": 2500
+      },
+      {
+       "n": "Carletto",
+       "d": "Tostado de miga de jamón y queso",
+       "p": 8500
+      },
+      {
+       "h": "Frutas y cereales"
+      },
+      {
+       "n": "Mix de frutas frescas",
+       "p": 3500
+      },
+      {
+       "n": "Mix de cereales",
+       "p": 2600
+      },
+      {
+       "h": "Dips"
+      },
+      {
+       "n": "Manteca, queso crema, mermelada o dulce de leche",
+       "p": 1000,
+       "x": 1
+      }
+     ]
+    },
+    {
+     "id": "caffe-alt",
+     "titulo": "Harinas alternativas",
+     "chip": "Harinas alt.",
+     "alt": true,
+     "avisos": [
+      "Desayuno clásico de harinas alternativas: demora 20 min"
+     ],
+     "items": [
+      {
+       "n": "Rápido",
+       "d": "Jarrito con mix de galletas (3 u.)",
+       "p": 8100,
+       "b": [
+        "alt"
+       ]
+      },
+      {
+       "n": "Clásico",
+       "d": "Café con leche o té con 2 tostadas de trigo sarraceno, harina de arroz y fécula de mandioca, y 2 dips",
+       "p": 8400,
+       "b": [
+        "alt"
+       ]
+      },
+      {
+       "n": "Infantil",
+       "d": "Chocolatada con cookie",
+       "p": 8200,
+       "b": [
+        "alt"
+       ]
+      }
+     ]
+    }
+   ],
+   "imagen": {
+    "src": "/img/desayuno-parla.webp",
+    "alt": "Desayuno de Parla: medialuna, tostado, yogur con granola y frutas, café con leche y alfajorcitos",
+    "ancho": 1600,
+    "alto": 900
+   }
+  },
+  {
+   "slug": "bebidas",
+   "frase": "Vinos, cervezas y cócteles en Río Cuarto",
+   "titulo": "Da bere",
+   "kicker": "Bebidas · cócteles",
+   "grabado": "bere",
+   "lede": "Porrones bien tirados, vinos para la mesa larga y el aperitivo a la italiana.",
+   "grupos": [
+    {
+     "id": "sin-alcohol",
+     "titulo": "Sin alcohol",
+     "items": [
+      {
+       "n": "Gaseosas 500 cc",
+       "d": "Pepsi, Pepsi Black, 7up, Mirinda",
+       "p": 4200
+      },
+      {
+       "n": "Gaseosas 269 cc",
+       "d": "Paso de los Toros pomelo / tónica",
+       "p": 3600
+      },
+      {
+       "n": "Eco de los Andes 500 cc",
+       "d": "Con y sin gas",
+       "p": 4200
+      },
+      {
+       "n": "Jugo de naranja exprimido",
+       "d": "Natural",
+       "p": 4900
+      },
+      {
+       "n": "Limonada 1 L",
+       "p": 7500
+      },
+      {
+       "n": "Limonada 500 cc",
+       "d": "Limón, menta y jengibre",
+       "p": 4400
+      }
+     ]
+    },
+    {
+     "id": "cervezas",
+     "titulo": "Cervezas",
+     "items": [
+      {
+       "n": "Stella Artois chopp 500 cc",
+       "p": 6500
+      },
+      {
+       "n": "Stella Artois chopp 330 cc",
+       "p": 4500
+      },
+      {
+       "n": "Stella Artois 1 L",
+       "p": 9900
+      },
+      {
+       "n": "Stella Artois 473 cc",
+       "p": 5900
+      },
+      {
+       "n": "Andes Origen 1 L",
+       "d": "Roja, IPA o rubia",
+       "p": 9500
+      },
+      {
+       "n": "Andes Origen 473 cc",
+       "d": "Roja, IPA o rubia",
+       "p": 5500
+      },
+      {
+       "n": "Corona 710 cc",
+       "p": 11000
+      },
+      {
+       "n": "Corona 330 cc",
+       "p": 6000
+      },
+      {
+       "n": "Sin alcohol",
+       "d": "Corona 330 cc o Stella Artois 473 cc",
+       "p": 6000
+      }
+     ]
+    },
+    {
+     "id": "tintos",
+     "titulo": "Vinos tintos",
+     "chip": "Tintos",
+     "items": [
+      {
+       "n": "Ala Colorada Cabernet Franc",
+       "p": 26000
+      },
+      {
+       "n": "Las Perdices Reserva Malbec",
+       "p": 22000
+      },
+      {
+       "n": "Las Perdices Malbec",
+       "p": 17000
+      },
+      {
+       "n": "Las Perdices Cabernet Sauvignon",
+       "p": 17000
+      },
+      {
+       "n": "Las Perdices Red Blend",
+       "p": 20000
+      },
+      {
+       "n": "Emilia Malbec",
+       "p": 16500
+      },
+      {
+       "n": "Killka Malbec",
+       "p": 17000
+      },
+      {
+       "n": "Partridge Malbec",
+       "p": 15000
+      },
+      {
+       "n": "Copa de vino Las Perdices Malbec",
+       "p": 5300,
+       "x": 1
+      }
+     ]
+    },
+    {
+     "id": "blancos",
+     "titulo": "Vinos blancos",
+     "chip": "Blancos",
+     "items": [
+      {
+       "n": "Las Perdices Riesling",
+       "p": 26000
+      },
+      {
+       "n": "Las Perdices Torrontés",
+       "p": 17000
+      },
+      {
+       "n": "Las Perdices Torrontés Dulce",
+       "p": 17000
+      },
+      {
+       "n": "Emilia Dulce Natural",
+       "p": 16500
+      },
+      {
+       "n": "Partridge Chardonnay Viognier",
+       "p": 15000
+      },
+      {
+       "n": "Las Perdices Sauvignon Blanc",
+       "p": 17000
+      },
+      {
+       "n": "Killka Sauvignon Blanc",
+       "p": 17000
+      },
+      {
+       "n": "Partridge Chardonnay",
+       "p": 15000
+      },
+      {
+       "n": "Copa de vino Las Perdices Chardonnay",
+       "p": 5300,
+       "x": 1
+      }
+     ]
+    },
+    {
+     "id": "rosados",
+     "titulo": "Vinos rosados",
+     "chip": "Rosados",
+     "items": [
+      {
+       "n": "Finca Flichman Rosé",
+       "p": 14000
+      },
+      {
+       "n": "Partridge Malbec Rosado Dulce",
+       "p": 12000
+      },
+      {
+       "n": "Salentein Rosé",
+       "p": 21000
+      }
+     ]
+    },
+    {
+     "id": "espumantes",
+     "titulo": "Espumantes",
+     "items": [
+      {
+       "n": "Barón B",
+       "p": 40000
+      },
+      {
+       "n": "Chandon Extra Brut",
+       "p": 30000
+      },
+      {
+       "n": "Nieto Senetiner Brut Nature",
+       "p": 30000
+      },
+      {
+       "n": "Las Perdices Extra Brut",
+       "p": 24000
+      },
+      {
+       "n": "Callia Extra Brut",
+       "p": 20000
+      }
+     ]
+    },
+    {
+     "id": "cocteles",
+     "titulo": "Cócteles clásicos",
+     "chip": "Cócteles",
+     "items": [
+      {
+       "n": "Aperol Spritz",
+       "d": "Aperol, espumante extra brut, soda y rodaja de naranja",
+       "p": 8800
+      },
+      {
+       "n": "Negroni Perfetto",
+       "d": "Vermut Antica Formula, Campari, gin Bombay y rodaja de naranja",
+       "p": 13200
+      },
+      {
+       "n": "Blu Negroni",
+       "d": "Gin Spirito Blu, vermut Carpano Rosso, Campari y rodaja de naranja",
+       "p": 8800
+      },
+      {
+       "n": "Carpano Orange",
+       "d": "Vermut Carpano Rosso, soda y rodaja de naranja",
+       "p": 7000
+      },
+      {
+       "n": "Carpano Bianco Tonic",
+       "d": "Vermut Carpano Bianco, agua tónica y rodaja de limón",
+       "p": 7000
+      },
+      {
+       "n": "Campari Orange",
+       "d": "Campari, jugo de naranja y rodaja de naranja",
+       "p": 7500
+      },
+      {
+       "n": "Campari Tonic",
+       "d": "Campari, agua tónica y rodaja de limón",
+       "p": 7000
+      },
+      {
+       "n": "Mimosa",
+       "d": "Espumante con jugo de naranja",
+       "p": 6500
+      },
+      {
+       "n": "Fernet Branca con cola",
+       "p": 7700
+      },
+      {
+       "n": "Fernet Brancamenta y soda",
+       "d": "Ricetta italiana",
+       "p": 7700
+      },
+      {
+       "n": "Gin Spirito Blu",
+       "d": "Con agua tónica",
+       "p": 7700
+      },
+      {
+       "n": "Gin tonic Beefeater",
+       "d": "Con agua tónica",
+       "p": 8800
+      },
+      {
+       "n": "Gin tonic Bombay",
+       "d": "Con agua tónica",
+       "p": 11000
+      },
+      {
+       "n": "Fernet Branca medida",
+       "p": 3300,
+       "x": 1
+      }
+     ]
+    },
+    {
+     "id": "whisky",
+     "titulo": "Whisky y licores",
+     "chip": "Whisky",
+     "items": [
+      {
+       "n": "Grappa Candolini",
+       "p": 11000
+      },
+      {
+       "n": "Johnnie Walker Black Label",
+       "p": 13000
+      },
+      {
+       "n": "Johnnie Walker Red Label",
+       "p": 9900
+      },
+      {
+       "n": "Baileys",
+       "p": 9900
+      }
+     ]
+    },
+    {
+     "id": "picar",
+     "titulo": "Para picar con el trago",
+     "chip": "Para picar",
+     "items": [
+      {
+       "n": "Dip de queso saborizado",
+       "p": 7000
+      },
+      {
+       "n": "Dip de maní",
+       "p": 500,
+       "todo": "confirmar precio"
+      },
+      {
+       "n": "Dip de aceitunas",
+       "p": 3000
+      }
+     ]
+    }
+   ],
+   "imagen": {
+    "src": "/img/gin-tonic-y-bruschettas.webp",
+    "alt": "Gin tonic con rodaja de naranja y un entrepán en Parla, Río Cuarto",
+    "ancho": 1600,
+    "alto": 900
+   }
+  },
+  {
+   "slug": "postres",
+   "frase": "Postres caseros en Río Cuarto",
+   "titulo": "Dolci",
+   "kicker": "Postres",
+   "grabado": "dolci",
+   "lede": "Para cerrar la sobremesa con algo dulce y otro cafecito.",
+   "grupos": [
+    {
+     "id": "postres",
+     "titulo": "Della nonna",
+     "items": [
+      {
+       "n": "Tiramisú fatto in casa",
+       "d": "Con chocolate amargo y un toque de Borghetti",
+       "p": 10000,
+       "star": "cafe"
+      },
+      {
+       "n": "Cannoli con crema suave de pistacho",
+       "d": "Con frutos secos y frutos rojos",
+       "p": 11000
+      },
+      {
+       "n": "Semifreddo de limón",
+       "d": "Con crumble de coco y ganache de chocolate",
+       "p": 9500
+      },
+      {
+       "n": "Cheesecake New York",
+       "d": "Horneado, con frutos rojos y ralladura de limón",
+       "p": 9500
+      },
+      {
+       "n": "Mousse al cioccolato",
+       "d": "Con praliné de frutos secos y cítricos confitados",
+       "p": 9500
+      },
+      {
+       "n": "Queso y dulce",
+       "p": 7500
+      },
+      {
+       "n": "Flan casero",
+       "p": 7500
+      },
+      {
+       "n": "Sorbete",
+       "d": "Chocolate, dulce de leche, limón o mascarpone",
+       "p": 7500
+      }
+     ]
+    }
+   ],
+   "imagen": null
+  },
+  {
+   "slug": "harinas-alternativas",
+   "frase": "Opciones con harinas alternativas y keto en Río Cuarto",
+   "titulo": "Harinas alternativas",
+   "kicker": "Pizzetas · pastas · keto",
+   "grabado": "harinas",
+   "lede": "Para que nadie se quede afuera de la mesa: opciones con harinas alternativas a la de trigo y opciones keto.",
+   "avisos": [
+    "Elaboramos con harinas alternativas. Si tenés celiaquía, avisanos antes de pedir y te contamos cómo lo preparamos."
+   ],
+   "grupos": [
+    {
+     "id": "h-pizzetas",
+     "titulo": "Pizzetas",
+     "items": [
+      {
+       "n": "Pizzeta mix de harinas",
+       "d": "Harinas de arroz, mandioca, almidón de maíz y sarraceno · salsa de tomates, mozzarella y olivas verdes",
+       "p": 12000,
+       "b": [
+        "alt",
+        "veggie"
+       ]
+      },
+      {
+       "n": "Pizzeta pan nube keto",
+       "d": "Salsa de tomates, mozzarella y olivas verdes",
+       "p": 9000,
+       "b": [
+        "keto",
+        "veggie"
+       ]
+      },
+      {
+       "h": "Adicionales para pizzetas"
+      },
+      {
+       "n": "Cebolla blanqueada / pesto de albahaca / tomate fresco",
+       "p": 2100,
+       "unit": "c/u",
+       "x": 1
+      },
+      {
+       "n": "Provolone y hongos / triquesa / rúcula y queso gruyere / rúcula y jamón crudo",
+       "p": 3200,
+       "unit": "c/u",
+       "x": 1
+      },
+      {
+       "n": "Langostinos / frutti di mare",
+       "p": 4300,
+       "unit": "c/u",
+       "x": 1
+      }
+     ]
+    },
+    {
+     "id": "h-pastas",
+     "titulo": "Pastas",
+     "avisos": [
+      "Tallarines de harinas alternativas: elaboración 30 min"
+     ],
+     "nota": "Incluyen salsa a elección: filetto, crema o mixta",
+     "items": [
+      {
+       "n": "Tallarines de harinas alternativas",
+       "p": 16000,
+       "b": [
+        "alt",
+        "demora"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "h-desayunos",
+     "titulo": "Desayunos",
+     "avisos": [
+      "Desayuno clásico de harinas alternativas: demora 20 min"
+     ],
+     "items": [
+      {
+       "n": "Rápido",
+       "d": "Jarrito con mix de galletas (3 u.)",
+       "p": 8100,
+       "b": [
+        "alt"
+       ]
+      },
+      {
+       "n": "Clásico",
+       "d": "Café con leche o té con 2 tostadas de trigo sarraceno, harina de arroz y fécula de mandioca, y 2 dips",
+       "p": 8400,
+       "b": [
+        "alt"
+       ]
+      },
+      {
+       "n": "Infantil",
+       "d": "Chocolatada con cookie",
+       "p": 8200,
+       "b": [
+        "alt"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "h-keto",
+     "titulo": "Keto",
+     "items": [
+      {
+       "n": "Keto",
+       "d": "Café con leche o té, pan nube, feta de jamón y queso y dip de queso crema",
+       "p": 9500,
+       "b": [
+        "keto"
+       ]
+      },
+      {
+       "n": "Pan nube keto (1)",
+       "p": 2500,
+       "b": [
+        "keto"
+       ]
+      },
+      {
+       "n": "Pan de almendra keto (1)",
+       "p": 4500,
+       "b": [
+        "keto"
+       ]
+      }
+     ]
+    }
+   ],
+   "imagen": null
+  }
+ ]
+}

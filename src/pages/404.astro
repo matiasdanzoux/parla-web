@@ -1,0 +1,15 @@
+---
+import Base from "../layouts/Base.astro";
+import { Boton } from "../lib/ui.js";
+---
+<Base titulo="Página no encontrada · Parla">
+  <section class="hero">
+    <p class="kicker">Error 404</p>
+    <h1 class="hero-title">Mamma mia</h1>
+    <p class="hero-text">Esta página no existe o cambió de lugar. La carta sigue acá.</p>
+  </section>
+  <nav class="grid" aria-label="Accesos" set:html={[
+    Boton({ titulo: "Inicio", sub: "Volver", href: "/" }),
+    Boton({ titulo: "Pizzas", sub: "La carta", href: "/pizzas" }),
+  ].join("")} />
+</Base>

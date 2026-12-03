@@ -1,0 +1,143 @@
+---
+import "../styles/global.css";
+import sitio from "../data/sitio.json";
+import carta from "../data/carta.json";
+import { Logo, SelloPA } from "../lib/ui.js";
+
+interface Props {
+  titulo: string;
+  descripcion?: string;
+  tema?: "home" | "carta";
+  volver?: boolean;
+  jsonld?: object | object[];
+  imagen?: string;
+}
+const { titulo, descripcion = sitio.descripcion, tema = "home", volver = false, jsonld, imagen = sitio.imagenCompartir } = Astro.props;
+
+const indexar = import.meta.env.PUBLIC_INDEXAR === "true";
+const GA4 = import.meta.env.PUBLIC_GA4_ID;
+const PIXEL = import.meta.env.PUBLIC_META_PIXEL_ID;
+const canonical = new URL(Astro.url.pathname.replace(/\/$/, "") || "/", Astro.site);
+const ogImage = new URL(imagen, Astro.site);
+
+const kickerMenu = (c) => (c.slug === "harinas-alternativas" ? "Y keto" : c.kicker.split(" · ")[0]);
+// Datos que necesita el script del navegador (reservas, cómo llegar, novedades)
+const datosCliente = {
+  wa: sitio.whatsappReservas,
+  mensaje: sitio.mensajeReserva,
+  locales: sitio.locales.map((l) => ({ slug: l.slug, nombre: l.nombre, telefono: l.telefono, maps: l.maps })),
+};
+---
+<!doctype html>
+<html lang="es-AR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>{titulo}</title>
+  <meta name="description" content={descripcion} />
+  <link rel="canonical" href={canonical} />
+  {!indexar && <meta name="robots" content="noindex, nofollow" />}
+  <meta name="theme-color" content="#2C2E35" />
+  <link rel="icon" href="/assets/pa.svg" type="image/svg+xml" />
+  <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="sitemap" href="/sitemap-index.xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_AR" />
+  <meta property="og:site_name" content={sitio.nombreCompleto} />
+  <meta property="og:title" content={titulo} />
+  <meta property="og:description" content={descripcion} />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:image" content={ogImage} />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Fuentes: Archivo ancha y DM Mono como reemplazo de Cairoli Now y Operator SSm hasta tener la licencia web -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,500;125,600;125,700;125,800&family=DM+Mono:ital,wght@0,400;0,500;1,400&display=swap" />
+
+  {jsonld && <script type="application/ld+json" set:html={JSON.stringify(jsonld)} />}
+
+  {GA4 && (
+    <>
+      <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA4}`}></script>
+      <script is:inline define:vars={{ GA4 }}>
+        window.dataLayer = window.dataLayer || [];
+        function gtag() { dataLayer.push(arguments); }
+        window.gtag = gtag;
+        gtag("js", new Date());
+        gtag("config", GA4);
+      </script>
+    </>
+  )}
+  {PIXEL && (
+    <script is:inline define:vars={{ PIXEL }}>
+      !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+      fbq("init", PIXEL); fbq("track", "PageView");
+    </script>
+  )}
+</head>
+<body class={indexar ? "" : "is-borrador"}>
+  <div class={`app${tema === "carta" ? " is-light" : ""}`} id="app">
+    <header class="topbar">
+      <div class="topbar-left">
+        {volver && (
+          <a class="back" href="/" aria-label="Volver al inicio">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>
+          </a>
+        )}
+        <a class="brand" href="/" aria-label="Parla, ir al inicio" set:html={Logo()} />
+      </div>
+      <button class="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><span></span></button>
+    </header>
+    <main id="view">
+      <slot />
+    </main>
+  </div>
+
+  <div class="scrim" id="scrim"></div>
+
+  <aside class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menú" tabindex="-1">
+    <div class="menu-top">
+      <span style="color:#fff" set:html={Logo(false)} />
+      <button class="close" type="button" data-action="cerrar" aria-label="Cerrar menú">×</button>
+    </div>
+    <p class="kicker">La carta</p>
+    <nav class="menu-nav" aria-label="La carta">
+      {carta.categorias.map((c) => (
+        <a href={`/${c.slug}`}><span>{c.titulo}</span><span>{kickerMenu(c)}</span></a>
+      ))}
+    </nav>
+    <button class="menu-cta" type="button" data-action="reservar">Reservá tu mesa</button>
+    <p class="kicker">Locales</p>
+    <ul class="grupo">
+      {sitio.locales.map((l) => <li><a href={`/locales/${l.slug}`}>{l.nombre}</a></li>)}
+    </ul>
+    <p class="kicker">Horarios</p>
+    <p>Il Caffè: {sitio.horarioCafe}.<br />Mediodía y noche: consultá por WhatsApp.</p>
+    <p class="kicker">Seguinos</p>
+    <p><a href={sitio.instagram.url} target="_blank" rel="noopener" style="color:var(--rosa);text-decoration:none">Instagram · @{sitio.instagram.usuario}</a></p>
+    <p class="kicker">Del grupo Marrero</p>
+    <ul class="grupo">
+      {sitio.grupo.map((m) => <li>{m.url ? <a href={m.url}>{m.nombre}</a> : <span>{m.nombre}</span>}</li>)}
+    </ul>
+    <div style="margin-top:28px;color:var(--arena)" set:html={SelloPA("seal-pa seal-pa--menu")} />
+  </aside>
+
+  <section class="bsheet" id="bsheet" role="dialog" aria-modal="true" aria-labelledby="bsheet-title" tabindex="-1">
+    <div class="bsheet-handle"></div>
+    <h2 class="bsheet-title" id="bsheet-title"></h2>
+    <p class="bsheet-sub" id="bsheet-sub"></p>
+    <div class="sedes" id="sedes"></div>
+    <p class="bsheet-note" id="bsheet-note"></p>
+  </section>
+
+  <script type="application/json" id="datos-parla" set:html={JSON.stringify(datosCliente)} />
+  <script>
+    import "../scripts/app.js";
+  </script>
+</body>
+</html>

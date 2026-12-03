@@ -1,0 +1,78 @@
+---
+import Base from "../layouts/Base.astro";
+import Foto from "../components/Foto.astro";
+import carta from "../data/carta.json";
+import sitio from "../data/sitio.json";
+import { Item, Aviso, Chip, Corner, GRABADOS, SelloPA, esc } from "../lib/ui.js";
+
+export function getStaticPaths() {
+  return carta.categorias.map((c, i) => ({
+    params: { categoria: c.slug },
+    props: { cat: c, siguiente: carta.categorias[(i + 1) % carta.categorias.length] },
+  }));
+}
+
+const { cat, siguiente } = Astro.props;
+const grupos = cat.grupos.filter((g) => g.items.length);
+
+// Datos estructurados: la carta como Menu de schema.org
+const jsonld = {
+  "@context": "https://schema.org",
+  "@type": "Menu",
+  name: `${cat.titulo} · ${sitio.marca}`,
+  inLanguage: "es-AR",
+  hasMenuSection: grupos.map((g) => ({
+    "@type": "MenuSection",
+    name: g.titulo,
+    hasMenuItem: g.items.filter((it) => it.n && !it.x).map((it) => ({
+      "@type": "MenuItem",
+      name: it.n,
+      ...(it.d ? { description: it.d } : {}),
+      ...(it.p ? { offers: { "@type": "Offer", price: it.p, priceCurrency: "ARS" } } : {}),
+    })),
+  })),
+};
+const descripcion = `${cat.titulo}: ${cat.lede} Carta y precios de Parla, ${sitio.ciudad}.`;
+---
+<Base titulo={`${cat.titulo} · ${cat.frase} | Parla`} descripcion={descripcion} tema="carta" volver jsonld={jsonld}>
+  <div data-seccion={cat.slug}></div>
+  {grupos.length > 1 && (
+    <nav class="chips" aria-label={`Secciones de ${cat.titulo}`} set:html={grupos.map(Chip).join("")} />
+  )}
+  <div class="sheet">
+    <Fragment set:html={["tl", "tr", "bl", "br"].map(Corner).join("")} />
+    <header class="carta-head">
+      <p class="kicker">{cat.kicker}</p>
+      <h1 class={`carta-title${cat.titulo.length > 12 ? " carta-title--long" : ""}`}>
+        {cat.titulo}<span class="carta-h1-frase">{cat.frase}</span>
+      </h1>
+      <p class="carta-lede">{cat.lede}</p>
+      <Fragment set:html={GRABADOS[cat.grabado] || ""} />
+    </header>
+    <Foto foto={cat.imagen} clase="foto-portada" prioridad />
+    <Fragment set:html={(cat.avisos || []).map(Aviso).join("")} />
+    {grupos.map((g) => (
+      <section class="group" id={`g-${g.id}`} data-group={g.id}>
+        <h2 class="group-title">{g.titulo}</h2>
+        {g.nota && <p class="group-note">{g.nota}</p>}
+        {g.imagenes && (
+          <div class="fotos-grupo">
+            {g.imagenes.map((f) => <Foto foto={f} clase="foto-cuadrada" />)}
+          </div>
+        )}
+        <Fragment set:html={(g.avisos || []).map(Aviso).join("") + g.items.map(Item).join("")} />
+      </section>
+    ))}
+    {cat.reglas && (
+      <div class="rules" set:html={`<h3 class="subhead">Reglas de la casa</h3>` + cat.reglas.map((r) => Item({ ...r, x: 1 })).join("")} />
+    )}
+    <footer class="carta-foot">
+      <Fragment set:html={SelloPA()} />
+      <p>Pizza e Caffè · Río Cuarto, Córdoba · Dal {sitio.desde}</p>
+      <a class="next" href={`/${siguiente.slug}`}>{siguiente.titulo} <span aria-hidden="true">→</span></a>
+    </footer>
+  </div>
+  <button class="fab" type="button" data-action="reservar">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.6" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-2-2l.8-1-1-2z" stroke-width="1.2"/></svg>Reservá
+  </button>
+</Base>

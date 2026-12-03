@@ -1,0 +1,91 @@
+---
+import Base from "../../layouts/Base.astro";
+import sitio from "../../data/sitio.json";
+import { ICO, Corner, Art, SelloPA } from "../../lib/ui.js";
+import { linkWhatsappServidor } from "../../lib/whatsapp.js";
+
+export function getStaticPaths() {
+  return sitio.locales.map((l) => ({ params: { local: l.slug }, props: { l } }));
+}
+const { l } = Astro.props;
+
+// Restaurant de schema.org: solo con datos confirmados (los null no se publican)
+const jsonld = {
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  name: `${l.nombre} · Pizza e Caffè`,
+  url: new URL(`/locales/${l.slug}`, Astro.site).href,
+  image: new URL(sitio.imagenCompartir, Astro.site).href,
+  servesCuisine: ["Pizza", "Italiana", "Cafetería"],
+  priceRange: "$$",
+  menu: new URL("/pizzas", Astro.site).href,
+  acceptsReservations: true,
+  address: {
+    "@type": "PostalAddress",
+    ...(l.direccion ? { streetAddress: l.direccion } : {}),
+    addressLocality: sitio.ciudad,
+    addressRegion: sitio.provincia,
+    addressCountry: "AR",
+  },
+  ...(l.telefono ? { telephone: "+54 " + l.telefono } : {}),
+  ...(l.fichaGoogle ? { sameAs: [l.fichaGoogle, sitio.instagram.url] } : { sameAs: [sitio.instagram.url] }),
+};
+const wa = linkWhatsappServidor(sitio.whatsappReservas, sitio.mensajeReserva, l.nombre, `locales/${l.slug}`);
+const otro = sitio.locales.find((x) => x.slug !== l.slug);
+---
+<Base
+  titulo={`Local ${l.nombre} · Pizza e Caffè en Río Cuarto`}
+  descripcion={`${l.nombre}, pizzería y cafetería en Río Cuarto. Dirección, horarios, reservas por WhatsApp y cómo llegar.`}
+  tema="carta"
+  volver
+  jsonld={jsonld}
+>
+  <div class="sheet">
+    <Fragment set:html={["tl", "tr", "bl", "br"].map(Corner).join("")} />
+    <header class="carta-head">
+      <p class="kicker">Nuestros locales</p>
+      <h1 class="carta-title">{l.nombre}<span class="carta-h1-frase">Pizza e Caffè en Río Cuarto</span></h1>
+      <p class="carta-lede">{l.texto}</p>
+      <Fragment set:html={Art("sombrero", "grabado")} />
+    </header>
+
+    <dl class="local-datos">
+      <div>
+        <dt>Dirección</dt>
+        <dd>{l.direccion ?? <span class="pendiente">Dirección pendiente</span>}<br />{sitio.ciudad}, {sitio.provincia}</dd>
+      </div>
+      <div>
+        <dt>Horarios</dt>
+        <dd>
+          {l.horarios ? <>{l.horarios}{l.horariosPendiente && <span class="pendiente"> (a confirmar)</span>}</> : <span class="pendiente">Horarios pendientes</span>}
+          <br />Il Caffè: {sitio.horarioCafe}
+        </dd>
+      </div>
+      <div>
+        <dt>Teléfono</dt>
+        <dd>
+          {l.telefono
+            ? <a href={`tel:+54${l.telefono.replace(/\s/g, "")}`} data-track="click_telefono" data-local={l.slug}>{l.telefono}</a>
+            : <span class="pendiente">Teléfono pendiente</span>}
+        </dd>
+      </div>
+    </dl>
+
+    <div class="local-botones">
+      <a class="btn btn--wide btn--accent" href={wa} target="_blank" rel="noopener" data-track="click_whatsapp" data-local={l.slug}>
+        <Fragment set:html={ICO.wa} /><span class="btn-title">Reservá tu mesa</span><span class="btn-sub">Por WhatsApp</span>
+      </a>
+      {l.maps
+        ? <a class="btn btn--wide" href={l.maps} target="_blank" rel="noopener" data-track="click_como_llegar" data-local={l.slug}>
+            <Fragment set:html={ICO.pin} /><span class="btn-title">Cómo llegar</span><span class="btn-sub">Google Maps</span>
+          </a>
+        : <p class="pendiente">Falta el link de la ficha de Google para el botón “Cómo llegar”.</p>}
+    </div>
+
+    <footer class="carta-foot">
+      <Fragment set:html={SelloPA()} />
+      <p>Pizza e Caffè · Río Cuarto, Córdoba · Dal {sitio.desde}</p>
+      {otro && <a class="next" href={`/locales/${otro.slug}`}>{otro.nombre} <span aria-hidden="true">→</span></a>}
+    </footer>
+  </div>
+</Base>

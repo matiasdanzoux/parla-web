@@ -1,0 +1,66 @@
+---
+import Base from "../layouts/Base.astro";
+import sitio from "../data/sitio.json";
+import { Boton, ICO, SelloGrande, Gondolero, SelloPA, esc } from "../lib/ui.js";
+
+const nov = sitio.novedades;
+const jsonld = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  name: sitio.nombreCompleto,
+  url: Astro.site?.href,
+  inLanguage: "es-AR",
+};
+---
+<Base titulo="Parla · Pizza e Caffè en Río Cuarto" jsonld={jsonld}>
+  <div class="stage">
+    <div class="stage-art" set:html={SelloGrande("seal-big spin") + Gondolero()} />
+
+    <section class="hero">
+      <p class="kicker">Pizza e Caffè · Río Cuarto</p>
+      <h1 class="hero-title">Bienvenidos<span class="sr-only"> a Parla, pizzería y cafetería en Río Cuarto</span></h1>
+      <p class="hero-text">Pizzas hechas <strong>100% a mano</strong>, con <strong>48h de leudado natural</strong> y al <strong>horno de barro</strong>. Pasá, que la mesa es larga.</p>
+    </section>
+
+    <nav class="grid" aria-label="Accesos">
+      <Fragment set:html={[
+        Boton({ titulo: "Pizzas", sub: "A mano · 48h de leudado", href: "/pizzas" }),
+        Boton({ titulo: "Cocina", sub: "Entradas · pastas · platos", href: "/cocina" }),
+        Boton({ titulo: "Cafetería", sub: "8–12:30 · 16–20:30", href: "/cafeteria" }),
+        Boton({ titulo: "Bebidas", sub: "Vinos · cervezas · cócteles", href: "/bebidas" }),
+        Boton({ titulo: "Postres", sub: "Caseros", href: "/postres" }),
+        Boton({ titulo: "Harinas alternativas", sub: "Y opciones keto", href: "/harinas-alternativas" }),
+        Boton({ titulo: "Reservá tu mesa", sub: "Por WhatsApp", action: "reservar", variant: "wide accent", icono: ICO.wa }),
+        Boton({ titulo: "Dónde estamos", sub: "Nuestros dos locales", action: "llegar", variant: "wide", icono: ICO.pin }),
+      ].join("")} />
+
+      <div class="btn btn--wide novita" role="group" aria-roledescription="carrusel" aria-label="Novedades">
+        <span class="novita-tag">Novedad</span>
+        <span class="novita-body">
+          {nov.map((n, i) => (
+            <a class="novita-slide" href={n.link} data-novita={n.id} aria-hidden={i ? "true" : "false"} tabindex={i ? "-1" : undefined} style="text-decoration:none">
+              <span class="novita-title">{n.titulo}</span><span class="novita-text">{n.texto}</span>
+            </a>
+          ))}
+        </span>
+        <span class="novita-arrow" aria-hidden="true">→</span>
+      </div>
+      <div class="novita-dots" style="grid-column:1/-1">
+        {nov.map((n, i) => <button type="button" data-dot={i} aria-label={`Ver novedad ${i + 1}`} aria-current={String(i === 0)}></button>)}
+      </div>
+    </nav>
+
+    <div class="diferencial" aria-label="Lo que nos hace Parla">
+      <div class="dif"><strong>A mano</strong><span>Cada pizza</span></div>
+      <div class="dif"><strong>48h</strong><span>De leudado</span></div>
+      <div class="dif"><strong>Al barro</strong><span>Nuestro horno</span></div>
+    </div>
+  </div>
+
+  <footer class="foot">
+    <Fragment set:html={SelloPA()} />
+    <p>Pizza e Caffè · Río Cuarto, Córdoba · Desde {sitio.desde}</p>
+    <p><a href={sitio.instagram.url} target="_blank" rel="noopener">@{sitio.instagram.usuario}</a> · Parte del grupo Marrero</p>
+    {sitio.creditoAgencia.mostrar && <p><a href={sitio.creditoAgencia.url} target="_blank" rel="noopener">{sitio.creditoAgencia.texto}</a></p>}
+  </footer>
+</Base>

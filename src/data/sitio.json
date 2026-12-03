@@ -1,0 +1,58 @@
+{
+  "marca": "Parla",
+  "nombreCompleto": "Parla · Pizza e Caffè",
+  "descripcion": "Pizzería y cafetería en Río Cuarto. Pizzas hechas 100% a mano, con 48h de leudado natural y al horno de barro. Carta, reservas por WhatsApp y cómo llegar.",
+  "ciudad": "Río Cuarto",
+  "provincia": "Córdoba",
+  "desde": 2021,
+  "imagenCompartir": "/img/parla-compartir.jpg",
+  "logo": "/assets/logo-parla.svg",
+  "sello": "/assets/pa.svg",
+  "instagram": { "usuario": "parlarestaurante", "url": "https://instagram.com/parlarestaurante" },
+
+  "whatsappReservas": "543585480005",
+  "whatsappReservasPendiente": "¿Un solo WhatsApp de reservas o uno por local?",
+  "mensajeReserva": "¡Hola Parla! Quiero reservar una mesa en {local} para __ personas, el día __ a las __",
+
+  "horarioCafe": "8:00 a 12:30 y 16:00 a 20:30",
+
+  "locales": [
+    {
+      "slug": "parla",
+      "nombre": "Parla",
+      "direccion": null,
+      "telefono": "3585 480005",
+      "horarios": "Lunes a viernes de 8 a 00 h",
+      "horariosPendiente": true,
+      "maps": null,
+      "fichaGoogle": null,
+      "texto": "La casa de Parla en Río Cuarto: pizzas al horno de barro, cocina italiana y cafetería desde la mañana."
+    },
+    {
+      "slug": "parla-oeste",
+      "nombre": "Parla Oeste",
+      "direccion": null,
+      "telefono": null,
+      "horarios": null,
+      "horariosPendiente": true,
+      "maps": null,
+      "fichaGoogle": null,
+      "texto": "La segunda casa de Parla, en el oeste de Río Cuarto."
+    }
+  ],
+
+  "novedades": [
+    { "id": "desayuno-parla", "titulo": "El desayuno Parla", "texto": "Tostón de palta, huevo y cherry, con café con leche o té. De 8:00 a 12:30.", "link": "/cafeteria" },
+    { "id": "fugazzeta-rellena", "titulo": "La fugazzeta rellena", "texto": "Doble masa y 500 g de mozzarella. Tarda 30 min: pedila apenas llegás.", "link": "/pizzas#g-rellenas" },
+    { "id": "harinas-alternativas", "titulo": "Harinas alternativas y keto", "texto": "Pizzetas, tallarines y desayunos para que nadie se quede afuera de la mesa.", "link": "/harinas-alternativas" }
+  ],
+
+  "grupo": [
+    { "nombre": "Restaurante Golf Club Río Cuarto", "url": null },
+    { "nombre": "Calle 9", "url": null },
+    { "nombre": "Marrero Catering", "url": null },
+    { "nombre": "Fishy · Resto de Mar", "url": null }
+  ],
+
+  "creditoAgencia": { "mostrar": false, "texto": "Diseño web: Roaming", "url": "https://roamingagencia.com.ar" }
+}
