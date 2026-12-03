@@ -19,7 +19,7 @@ npm run build      # genera dist/
 | `src/data/sitio.json` | Locales (dirección, horarios, teléfono, Maps), WhatsApp de reservas, novedades de la home, grupo, crédito de agencia. `null` = dato pendiente. |
 | `src/pages/[categoria].astro` | Páginas de la carta: `/pizzas`, `/cocina`, `/cafeteria`, `/bebidas`, `/postres`, `/harinas-alternativas`. |
 | `src/pages/locales/[local].astro` | `/locales/parla` y `/locales/parla-oeste`, con JSON-LD `Restaurant`. |
-| `src/components/Foto.astro` | Muestra la foto local (`/img/...`) con su ancho y alto, o "Foto pendiente" en el borrador. |
+| `src/components/Foto.astro` | Muestra la foto local (`/img/...`) con su ancho y alto. Las fotos ilustran algunas secciones, no todas: sin foto no se muestra nada. |
 | `src/scripts/origen.js` | WhatsApp con origen (página desde la que escriben) y eventos de medición. |
 | `src/lib/ui.js` | Piezas de interfaz: logo, sellos, ilustraciones, ítems de carta. |
 | `public/assets/*.svg` | Vectores originales del manual de marca (logo, PA, sombrero, caritas, gondolero). |

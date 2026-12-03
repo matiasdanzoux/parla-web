@@ -286,8 +286,7 @@
       }
      ]
     }
-   ],
-   "imagen": null
+   ]
   },
   {
    "slug": "cocina",
@@ -333,7 +332,13 @@
        "d": "Láminas de peceto con salsa tonnata, alcaparras y huevo duro",
        "p": 16000
       }
-     ]
+     ],
+     "imagen": {
+      "src": "/img/duo-de-bruschettas.webp",
+      "alt": "Dúo de bruschettas de Parla: jamón crudo con peras asadas y langostinos con tomates secos",
+      "ancho": 1600,
+      "alto": 900
+     }
     },
     {
      "id": "empanadas",
@@ -420,7 +425,13 @@
         "veggie"
        ]
       }
-     ]
+     ],
+     "imagen": {
+      "src": "/img/ciabatta-de-cerdo.webp",
+      "alt": "Ciabatta de cerdo desmechado con rúcula de Parla, Río Cuarto",
+      "ancho": 1600,
+      "alto": 900
+     }
     },
     {
      "id": "insalate",
@@ -586,7 +597,13 @@
         "veggie"
        ]
       }
-     ]
+     ],
+     "imagen": {
+      "src": "/img/cintas-verdes-alla-puttanesca.webp",
+      "alt": "Cintas verdes alla puttanesca con tomates cherry y alcaparras de Parla",
+      "ancho": 1600,
+      "alto": 900
+     }
     },
     {
      "id": "pastas-clasicas",
@@ -673,8 +690,8 @@
     }
    ],
    "imagen": {
-    "src": "/img/lasagna-y-vino-parla.webp",
-    "alt": "Lasagna al forno con una copa y un vino tinto en una mesa de Parla, Río Cuarto",
+    "src": "/img/pasta-al-horno-y-vino.webp",
+    "alt": "Pasta gratinada al horno con una copa y un vino tinto en una mesa de Parla, Río Cuarto",
     "ancho": 1600,
     "alto": 900
    }
@@ -1055,7 +1072,13 @@
        "d": "Corona 330 cc o Stella Artois 473 cc",
        "p": 6000
       }
-     ]
+     ],
+     "imagen": {
+      "src": "/img/cerveza-y-focaccia.webp",
+      "alt": "Cerveza y focaccia rellena en una mesa de Parla, Río Cuarto",
+      "ancho": 1600,
+      "alto": 900
+     }
     },
     {
      "id": "tintos",
@@ -1315,8 +1338,7 @@
       }
      ]
     }
-   ],
-   "imagen": null
+   ]
   },
   {
    "slug": "postres",
@@ -1371,8 +1393,7 @@
       }
      ]
     }
-   ],
-   "imagen": null
+   ]
   },
   {
    "slug": "harinas-alternativas",
@@ -1509,8 +1530,7 @@
       }
      ]
     }
-   ],
-   "imagen": null
+   ]
   }
  ]
 }

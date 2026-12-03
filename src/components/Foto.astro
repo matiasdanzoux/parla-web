@@ -1,7 +1,6 @@
 ---
-/* Foto de la carta.
-   - src local (/img/...) → muestra la foto con su ancho y alto reales (la página no salta al cargar).
-   - src externo (http...) o vacío → "Foto pendiente" (solo visible mientras el sitio no se indexa). */
+/* Foto de la carta: las fotos ilustran algunas secciones, no todas.
+   Si no hay foto (o el src no es local, /img/...), no se muestra nada. */
 interface Props {
   foto?: { src: string; alt: string; ancho: number; alto: number } | null;
   clase?: string;
@@ -9,9 +8,8 @@ interface Props {
 }
 const { foto, clase = "", prioridad = false } = Astro.props;
 const local = foto?.src?.startsWith("/");
-const indexar = import.meta.env.PUBLIC_INDEXAR === "true";
 ---
-{local ? (
+{local && (
   <img
     class={`foto ${clase}`}
     src={foto!.src}
@@ -22,6 +20,4 @@ const indexar = import.meta.env.PUBLIC_INDEXAR === "true";
     fetchpriority={prioridad ? "high" : undefined}
     decoding="async"
   />
-) : !indexar && foto !== undefined ? (
-  <div class={`foto foto--pendiente ${clase}`} aria-hidden="true">Foto pendiente</div>
-) : null}
+)}

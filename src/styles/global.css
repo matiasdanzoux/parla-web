@@ -360,11 +360,9 @@ svg{display:block}
 .foto-portada{aspect-ratio:16/9;object-fit:cover;margin:0 0 18px}
 .fotos-grupo{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin:4px 0 14px}
 .foto-cuadrada{aspect-ratio:1;object-fit:cover}
-.foto--pendiente{display:grid;place-items:center;aspect-ratio:16/9;margin:0 0 18px;border:1.5px dashed #E07B1A;color:#E07B1A;font-family:var(--f-label);font-weight:700;font-stretch:125%;font-size:11px;letter-spacing:.1em;text-transform:uppercase;background:rgba(224,123,26,.06)}
 
 /* Datos pendientes: en naranja mientras el sitio es borrador, ocultos al publicar con dominio */
 .pendiente{color:#E07B1A;font-weight:500}
-body:not(.is-borrador) .pendiente,body:not(.is-borrador) .foto--pendiente{display:none}
 
 /* Página de local */
 .local-datos{margin:0 0 20px;display:grid;gap:14px}

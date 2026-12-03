@@ -1,12 +1,16 @@
 {
   "carpeta": "../../_trabajo/jpg",
   "fotos": [
-    { "entrada": "IMG_5113.jpg", "nombre": "lasagna-y-vino-parla", "tipo": "portada" },
+    { "entrada": "IMG_5113.jpg", "nombre": "pasta-al-horno-y-vino", "tipo": "portada" },
     { "entrada": "IMG_3119.jpg", "nombre": "desayuno-parla", "tipo": "portada" },
     { "entrada": "IMG_5300.jpg", "nombre": "gin-tonic-y-bruschettas", "tipo": "portada", "foco": "north" },
     { "entrada": "IMG_5334.jpg", "nombre": "entrecot-grillado", "tipo": "cuadrada" },
     { "entrada": "IMG_5359.jpg", "nombre": "bondiola", "tipo": "cuadrada" },
     { "entrada": "IMG_5372(1).jpg", "nombre": "trucha-salmonada-grillada", "tipo": "cuadrada" },
+    { "entrada": "IMG_5254.jpg", "nombre": "duo-de-bruschettas", "tipo": "portada", "foco": "centre" },
+    { "entrada": "IMG_5074.jpg", "nombre": "ciabatta-de-cerdo", "tipo": "portada", "foco": "centre" },
+    { "entrada": "IMG_5167.jpg", "nombre": "cintas-verdes-alla-puttanesca", "tipo": "portada", "foco": "centre" },
+    { "entrada": "IMG_5206.jpg", "nombre": "cerveza-y-focaccia", "tipo": "portada", "foco": "centre" },
     { "entrada": "IMG_3119.jpg", "nombre": "parla-compartir", "tipo": "og" }
   ]
 }
