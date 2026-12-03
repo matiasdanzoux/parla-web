@@ -17,7 +17,9 @@ const { titulo, descripcion = sitio.descripcion, tema = "home", volver = false, 
 const indexar = import.meta.env.PUBLIC_INDEXAR === "true";
 const GA4 = import.meta.env.PUBLIC_GA4_ID;
 const PIXEL = import.meta.env.PUBLIC_META_PIXEL_ID;
-const canonical = new URL(Astro.url.pathname.replace(/\/$/, "") || "/", Astro.site);
+// URL limpia: sin .html ni /index (Netlify sirve /pizzas.html como /pizzas)
+const ruta = Astro.url.pathname.replace(/(\/index)?\.html$/, "").replace(/\/$/, "") || "/";
+const canonical = new URL(ruta, Astro.site);
 const ogImage = new URL(imagen, Astro.site);
 
 const kickerMenu = (c) => (c.slug === "harinas-alternativas" ? "Y keto" : c.kicker.split(" · ")[0]);
