@@ -296,7 +296,7 @@ svg{display:block}
 
 .menu{
   position:fixed;z-index:50;top:0;bottom:0;right:0;width:min(360px,88vw);
-  overflow-y:auto;padding:18px 22px 40px;
+  overflow-y:auto;padding:18px 22px calc(104px + env(safe-area-inset-bottom));
   background:var(--pizarra) var(--texture);color:var(--blanco);border-left:1px solid rgba(205,186,172,.25);
   transform:translateX(100%);transition:transform .3s cubic-bezier(.2,.8,.2,1);visibility:hidden;
 }
@@ -313,6 +313,11 @@ svg{display:block}
 .menu .grupo a:hover{color:var(--rosa)}
 .menu .grupo span{display:block;padding:5px 0;font-size:12.5px;color:var(--arena)}
 .menu-cta{display:block;margin-top:18px;padding:13px;text-align:center;border-radius:var(--radius);background:var(--rosa);color:var(--negro);font-family:var(--f-display);font-weight:700;font-stretch:125%;text-transform:uppercase;font-size:13px;letter-spacing:.06em;width:100%}
+/* Aire entre bloques del menú (Locales, Horarios, Seguinos, Grupo) */
+.menu .kicker{margin:32px 0 10px}
+.menu-top + .kicker{margin-top:8px}
+.menu p{margin:0}
+.menu-nav a span:last-child{white-space:nowrap;padding-left:12px}
 
 .bsheet{
   position:fixed;z-index:50;left:50%;bottom:0;width:100%;max-width:var(--col);
