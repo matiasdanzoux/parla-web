@@ -1,7 +1,7 @@
 {
   "marca": "Parla",
   "nombreCompleto": "Parla · Pizza e Caffè",
-  "descripcion": "Pizzería y cafetería en Río Cuarto. Pizzas hechas 100% a mano, con 48h de leudado natural y al horno de barro. Carta, reservas por WhatsApp y cómo llegar.",
+  "descripcion": "Pizzería y cafetería en Río Cuarto. Pizzas hechas 100% a mano y con 48h de leudado natural. Carta, reservas por WhatsApp y cómo llegar.",
   "ciudad": "Río Cuarto",
   "provincia": "Córdoba",
   "desde": 2021,
@@ -26,7 +26,7 @@
       "horariosPendiente": true,
       "maps": null,
       "fichaGoogle": null,
-      "texto": "La casa de Parla en Río Cuarto: pizzas al horno de barro, cocina italiana y cafetería desde la mañana."
+      "texto": "La casa de Parla en Río Cuarto: pizzas hechas a mano, cocina italiana y cafetería desde la mañana."
     },
     {
       "slug": "parla-oeste",

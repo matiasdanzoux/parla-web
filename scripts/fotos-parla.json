@@ -11,6 +11,7 @@
     { "entrada": "IMG_5074.jpg", "nombre": "ciabatta-de-cerdo", "tipo": "portada", "foco": "centre" },
     { "entrada": "IMG_5167.jpg", "nombre": "cintas-verdes-alla-puttanesca", "tipo": "portada", "foco": "centre" },
     { "entrada": "IMG_5206.jpg", "nombre": "cerveza-y-focaccia", "tipo": "portada", "foco": "centre" },
-    { "entrada": "IMG_3119.jpg", "nombre": "parla-compartir", "tipo": "og" }
+    { "entrada": "IMG_3119.jpg", "nombre": "parla-compartir", "tipo": "og" },
+    { "entrada": "../framer/pizza-framer.jpg", "nombre": "pizza-parla", "tipo": "portada", "foco": "centre" }
   ]
 }

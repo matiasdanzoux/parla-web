@@ -14,7 +14,7 @@
    "titulo": "Le Pizze",
    "kicker": "Pizzas",
    "grabado": "pizza",
-   "lede": "Hechas 100% a mano y al horno de barro, como en casa de la nonna.",
+   "lede": "Hechas 100% a mano, como en casa de la nonna.",
    "avisos": [
     "Nuestras pizzas: mezcla de harinas y mínimo 48h de leudado natural. Una masa más sana y liviana."
    ],
@@ -286,7 +286,13 @@
       }
      ]
     }
-   ]
+   ],
+   "imagen": {
+    "src": "/img/pizza-parla.webp",
+    "alt": "Pizza recién salida del horno, con queso gratinado y nueces, servida en tabla de madera en Parla, Río Cuarto",
+    "ancho": 1600,
+    "alto": 900
+   }
   },
   {
    "slug": "cocina",
