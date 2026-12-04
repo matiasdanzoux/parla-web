@@ -27,16 +27,16 @@
        "n": "Mozzarella",
        "d": "Salsa de tomates, mozzarella y olivas verdes",
        "pp": 2300,
-       "p": 18000,
+       "p": 19000,
        "b": [
         "veggie"
        ]
       },
       {
        "n": "Nápola",
-       "d": "Salsa de tomates, mozzarella, reggianito, tomate fresco y ajo (opcional)",
+       "d": "Salsa de tomates, mozzarella, reggianito, tomate fresco y ajo",
        "pp": 2400,
-       "p": 19000,
+       "p": 20000,
        "b": [
         "veggie"
        ]
@@ -44,7 +44,7 @@
       {
        "n": "Basil",
        "d": "Salsa de tomates, mozzarella y pesto de albahaca",
-       "p": 18000,
+       "p": 19000,
        "b": [
         "veggie"
        ]
@@ -52,7 +52,7 @@
       {
        "n": "Fugazzeta Bianca",
        "d": "Mozzarella, reggianito y cebolla blanqueada",
-       "p": 17300,
+       "p": 18000,
        "b": [
         "veggie"
        ]
@@ -60,7 +60,7 @@
       {
        "n": "Fugazzeta Rossa",
        "d": "Salsa de tomates, mozzarella, reggianito y cebolla blanqueada",
-       "p": 18300,
+       "p": 19000,
        "b": [
         "veggie"
        ]
@@ -68,7 +68,7 @@
       {
        "n": "Especial",
        "d": "Salsa de tomates, mozzarella, jamón cocido y morrones asados",
-       "p": 21000
+       "p": 22000
       },
       {
        "n": "Adicional doble queso",
@@ -84,27 +84,27 @@
       {
        "n": "Frutti di Mare",
        "d": "Salsa de tomates, mozzarella, escabeche de mejillones, berberechos y langostinos salteados con verdeo",
-       "p": 27000,
+       "p": 28000,
        "star": "pizza"
       },
       {
        "n": "Siamo Fuori",
        "d": "Salsa de tomates, mozzarella y vegetales al wok",
-       "p": 19800,
+       "p": 21000,
        "b": [
         "veggie"
        ]
       },
       {
        "n": "Mortaletta",
-       "d": "Salsa de tomates, mozzarella, mortadela con pistacho y pesto",
-       "p": 21300,
+       "d": "Salsa de tomates, mozzarella, mortadela con pistacho y rúcula",
+       "p": 22000,
        "star": "pizza"
       },
       {
        "n": "Confit de portobellos y cherry",
        "d": "Salsa de tomates, mozzarella, tomates cherry y portobellos confitados",
-       "p": 21300,
+       "p": 22000,
        "b": [
         "veggie"
        ]
@@ -112,7 +112,7 @@
       {
        "n": "Langostino Diavolo",
        "d": "Salsa de tomates, mozzarella, langostinos salteados con manteca, paprika y rúcula",
-       "p": 27000
+       "p": 28000
       }
      ]
     },
@@ -123,7 +123,7 @@
       {
        "n": "Rúcula y queso",
        "d": "Salsa de tomates, mozzarella, hojas de rúcula y gruyere",
-       "p": 22800,
+       "p": 24000,
        "b": [
         "veggie"
        ]
@@ -131,17 +131,17 @@
       {
        "n": "Rúcula y jamón crudo",
        "d": "Salsa de tomates, mozzarella, hojas de rúcula, jamón crudo y gruyere",
-       "p": 25300
+       "p": 26000
       },
       {
        "n": "Calabresa",
        "d": "Salsa de tomates, mozzarella y calabresa",
-       "p": 22600
+       "p": 23000
       },
       {
        "n": "Fugazzeta Azzurro",
        "d": "Salsa de tomates, mozzarella, queso azul y cebolla blanqueada",
-       "p": 20200,
+       "p": 21000,
        "b": [
         "veggie"
        ]
@@ -149,20 +149,20 @@
       {
        "n": "Provolone y hongos",
        "d": "Salsa de tomates, mozzarella, provolone y portobellos frescos",
-       "p": 23200,
+       "p": 24000,
        "b": [
         "veggie"
        ]
       },
       {
        "n": "Panceta y verdeo",
-       "d": "Salsa de tomates, mozzarella y panceta ahumada con verdeo salteado",
-       "p": 21600
+       "d": "Salsa de tomates, mozzarella y panceta ahumada con verdeo salteado al oliva",
+       "p": 23000
       },
       {
        "n": "Triquesa",
        "d": "Salsa de tomates, mozzarella, gruyere, provolone y olivas negras",
-       "p": 21400,
+       "p": 22000,
        "b": [
         "veggie"
        ]
@@ -170,22 +170,22 @@
       {
        "n": "Zio Carry",
        "d": "Salsa de tomates, mozzarella, jamón, palmitos, pimientos asados al rescoldo, olivas negras y salsa golf (huevo duro opcional)",
-       "p": 22800
+       "p": 24000
       },
       {
        "n": "Blas Armando",
        "d": "Salsa de tomates, mozzarella, tiras de panceta ahumada y huevos frescos al horno",
-       "p": 24000
+       "p": 25000
       },
       {
        "n": "Brasilera",
        "d": "Salsa de tomates, mozzarella, jamón, ananá y azúcar negra",
-       "p": 22900
+       "p": 24000
       },
       {
        "n": "Azzurro",
        "d": "Salsa de tomates, mozzarella, queso azul y praliné de frutos secos",
-       "p": 23200,
+       "p": 24000,
        "b": [
         "veggie"
        ]
@@ -193,12 +193,12 @@
       {
        "n": "Anchorena",
        "d": "Salsa de tomates, mozzarella y filetes de anchoas",
-       "p": 19000
+       "p": 20000
       },
       {
        "n": "Pizzurla picante",
-       "d": "Salsa de tomates, mozzarella, pamplona y ají picante",
-       "p": 22600
+       "d": "Salsa de tomates, mozzarella, embutido español pamplona y ají picante",
+       "p": 23000
       }
      ]
     },
@@ -212,7 +212,7 @@
       {
        "n": "Fugazzeta (grande)",
        "d": "Doble masa, 500 g de mozzarella, provolone, reggianito y 400 g de cebolla dorada al horno",
-       "p": 28300,
+       "p": 29000,
        "b": [
         "demora",
         "veggie"
@@ -221,8 +221,8 @@
       },
       {
        "n": "Fugazzeta napolitana",
-       "d": "Doble masa, 500 g de mozzarella, provolone, reggianito, tomate fresco y 400 g de cebolla dorada al horno",
-       "p": 33500,
+       "d": "Doble masa, 500 g de mozzarella, provolone, tomate fresco y 400 g de cebolla dorada al horno",
+       "p": 34000,
        "b": [
         "demora",
         "veggie"
@@ -230,8 +230,8 @@
       },
       {
        "n": "Fugazzeta con jamón",
-       "d": "Doble masa, 500 g de mozzarella, provolone, reggianito, jamón cocido y 400 g de cebolla dorada al horno",
-       "p": 33500,
+       "d": "Doble masa, 500 g de mozzarella, provolone, jamón cocido y 400 g de cebolla dorada al horno",
+       "p": 34000,
        "b": [
         "demora"
        ]
@@ -268,19 +268,19 @@
       },
       {
        "n": "Cebolla blanqueada / pesto de albahaca / tomate fresco",
-       "p": 2100,
+       "p": 2500,
        "unit": "c/u",
        "x": 1
       },
       {
        "n": "Provolone y hongos / triquesa / rúcula y queso gruyere / rúcula y jamón crudo",
-       "p": 3200,
+       "p": 3500,
        "unit": "c/u",
        "x": 1
       },
       {
        "n": "Langostinos / frutti di mare",
-       "p": 4300,
+       "p": 4500,
        "unit": "c/u",
        "x": 1
       }
@@ -309,7 +309,7 @@
       {
        "n": "Antipasto italiano",
        "d": "Lomito ahumado, jamón crudo y mortadela con pistacho · queso reggianito, camembert y sfoglia de tomates secos · olivas, porotos encurtidos y paté de hígado · con bastones de focaccia",
-       "p": 28000,
+       "p": 32000,
        "b": [
         "compartir"
        ],
@@ -318,12 +318,12 @@
       {
        "n": "Provoleta rellena",
        "d": "Con hilos de jamón crudo y pesto de albahaca",
-       "p": 18000
+       "p": 19000
       },
       {
        "n": "Provoleta napolitana",
        "d": "Con salsa de tomate y chimi de albahaca y ajo (opcional)",
-       "p": 16000,
+       "p": 17000,
        "b": [
         "veggie"
        ]
@@ -336,7 +336,7 @@
       {
        "n": "Vitel toné",
        "d": "Láminas de peceto con salsa tonnata, alcaparras y huevo duro",
-       "p": 16000
+       "p": 17000
       }
      ],
      "imagen": {
@@ -354,17 +354,17 @@
       {
        "n": "Italiana",
        "d": "Cremoso de mejillones, jengibre y lima",
-       "p": 6000
+       "p": 6500
       },
       {
        "n": "Porteña",
        "d": "Entrecot cortado a cuchillo, cebolla y verdeo",
-       "p": 6000
+       "p": 6500
       },
       {
        "n": "Manduca",
        "d": "Mozzarella, portobellos y verdeo",
-       "p": 5000,
+       "p": 5500,
        "b": [
         "veggie"
        ]
@@ -372,7 +372,7 @@
       {
        "n": "Caprese",
        "d": "Mozzarella, tomate y pesto de albahaca",
-       "p": 4500,
+       "p": 5000,
        "b": [
         "veggie"
        ]
@@ -380,7 +380,7 @@
       {
        "n": "Popolo",
        "d": "Mozzarella y jamón cocido",
-       "p": 4500
+       "p": 5000
       }
      ]
     },
@@ -396,6 +396,11 @@
        "b": [
         "veggie"
        ]
+      },
+      {
+       "n": "Agregado de jamón crudo",
+       "p": 3000,
+       "x": 1
       },
       {
        "n": "Piadina Emblema",
@@ -414,11 +419,6 @@
        "p": 18000
       },
       {
-       "n": "Ciabatta de cerdo",
-       "d": "Pan italiano, cerdo horneado lentamente al romero y limón, desmechado, con rúcula y provolone fundido",
-       "p": 18000
-      },
-      {
        "n": "Focaccia de jamón crudo",
        "d": "Pan plano con hierbas, jamón crudo, queso crema, rúcula y tomates asados",
        "p": 16000
@@ -431,13 +431,7 @@
         "veggie"
        ]
       }
-     ],
-     "imagen": {
-      "src": "/img/ciabatta-de-cerdo.webp",
-      "alt": "Ciabatta de cerdo desmechado con rúcula de Parla, Río Cuarto",
-      "ancho": 1600,
-      "alto": 900
-     }
+     ]
     },
     {
      "id": "insalate",
@@ -446,27 +440,27 @@
       {
        "n": "Amoratta",
        "d": "Langostinos, palta, hojas verdes, tomates secos, parmesano y aderezo cremoso",
-       "p": 18000
+       "p": 23000
       },
       {
        "n": "Cesare pollo",
        "d": "Mezcla de lechugas, parmesano, croutones y aderezo especial",
-       "p": 15500
+       "p": 18000
       },
       {
        "n": "Cesare langostinos",
        "d": "Mezcla de lechugas, parmesano, croutones y aderezo especial",
-       "p": 18000
+       "p": 23000
       },
       {
        "n": "Mediterránea",
        "d": "Hojas verdes, jamón crudo, lonjas de queso, tomates cherry y olivas",
-       "p": 15500
+       "p": 18000
       },
       {
        "n": "Citadina",
        "d": "Rúcula, peras asadas, camembert y almendras tostadas con reducción de miel y aceto",
-       "p": 14000,
+       "p": 18000,
        "b": [
         "veggie"
        ]
@@ -474,7 +468,7 @@
       {
        "n": "Italiana vegana",
        "d": "Tomate seco, hojas verdes, tomates cherry, hummus de garbanzo, olivas negras y cebolla morada",
-       "p": 13000,
+       "p": 16000,
        "b": [
         "veggie"
        ]
@@ -489,22 +483,22 @@
       {
        "n": "Trucha salmonada grillada",
        "d": "Con crema suave de limón y vegetales asados",
-       "p": 30000
+       "p": 31000
       },
       {
        "n": "Entrecot grillado",
        "d": "Con chutney de tomate y albahaca fresca, acompañado de puré rústico",
-       "p": 27000
+       "p": 29000
       },
       {
        "n": "Pollo alla siciliana",
        "d": "Con tomate fresco, alcaparras y olivas, con ensalada caprese y rúcula",
-       "p": 24000
+       "p": 26000
       },
       {
        "n": "Bondiola",
        "d": "Con reducción de oporto y manzanas, con cremoso de cabutia asada",
-       "p": 26000
+       "p": 27000
       }
      ],
      "imagenes": [
@@ -536,7 +530,7 @@
       {
        "n": "Risotto ai funghi",
        "d": "Arroz carnaroli cremoso con portobellos frescos y parmesano",
-       "p": 21000,
+       "p": 24000,
        "b": [
         "veggie"
        ]
@@ -544,28 +538,28 @@
       {
        "n": "Risotto frutti di mare",
        "d": "Con mejillones, berberechos y langostinos",
-       "p": 24000
+       "p": 27000
       },
       {
        "n": "Lasagna tradizionale al forno",
        "d": "Carne, espinaca, jamón y mozzarella con bolognesa",
-       "p": 21500,
+       "p": 23000,
        "star": "pizza"
       },
       {
        "n": "Canelones de pollo y champiñones",
        "d": "Con bechamel suave y provolone gratinado",
-       "p": 21000
+       "p": 23000
       },
       {
        "n": "Cintas verdes alla puttanesca",
        "d": "Tomate, anchoas, alcaparras, olivas negras y un toque de peperoncino",
-       "p": 19500
+       "p": 21000
       },
       {
        "n": "Agnolotti de cabutia asada",
        "d": "Almendras tostadas y provolone con crema suave de albahaca",
-       "p": 18500,
+       "p": 22000,
        "b": [
         "veggie"
        ]
@@ -573,32 +567,32 @@
       {
        "n": "Sorrentinos de cordero braseado",
        "d": "Con salsa de hongos",
-       "p": 22000
+       "p": 25000
       },
       {
        "n": "Tagliatelle al nero con langostinos",
        "d": "Con lima y jengibre",
-       "p": 23500
+       "p": 28600
       },
       {
        "n": "Agnolotti de carne braseada",
        "d": "Con manteca de hierbas y parmesano",
-       "p": 19000
+       "p": 23000
       },
       {
        "n": "Malfatti de trucha",
        "d": "Con crema ligera de bagna cauda",
-       "p": 23500
+       "p": 26000
       },
       {
        "n": "Sorrentinos de jamón y queso",
        "d": "Con salsa pomodoro y albahaca fresca",
-       "p": 18000
+       "p": 22000
       },
       {
        "n": "Lasagna de vegetales de estación",
        "d": "Berenjenas, zucchini y zapallo, con filetto y bechamel",
-       "p": 18500,
+       "p": 20000,
        "b": [
         "veggie"
        ]
@@ -621,11 +615,11 @@
      "items": [
       {
        "n": "Tagliatelle frescos",
-       "p": 12500
+       "p": 13500
       },
       {
        "n": "Gnocchi de papa caseros",
-       "p": 12500
+       "p": 13500
       },
       {
        "n": "Ravioli de pollo y vegetales",
@@ -649,12 +643,12 @@
       },
       {
        "n": "Salsa di funghi o frutti di mare",
-       "p": 7000,
+       "p": 9000,
        "x": 1
       },
       {
        "n": "Gratinado",
-       "p": 3000,
+       "p": 4000,
        "x": 1
       }
      ]
@@ -667,12 +661,12 @@
       {
        "n": "Mini gnocchi o mini tagliatelle",
        "d": "Con salsa filetto, crema o mixta",
-       "p": 10000
+       "p": 11000
       },
       {
        "n": "Mini ravioles",
        "d": "Con salsa filetto, crema o mixta",
-       "p": 12000
+       "p": 13000
       },
       {
        "n": "Tiritas de pollo con puré",
@@ -717,7 +711,7 @@
      "items": [
       {
        "n": "Parla",
-       "d": "Café con leche o té y tostón de palta, huevo y cherry",
+       "d": "Café doble o infusión y tostón de palta, huevo y cherry",
        "p": 15100,
        "star": "cafe"
       },
@@ -728,22 +722,22 @@
       },
       {
        "n": "Clásico con medialunas",
-       "d": "Café con leche o té con dos medialunas",
+       "d": "Café doble o infusión con dos medialunas",
        "p": 5800
       },
       {
        "n": "Clásico con tostadas",
-       "d": "Café con leche o té, dos tostadas y 2 dips",
+       "d": "Café doble o infusión, dos tostadas y 2 dips (manteca, queso, mermelada o dulce de leche)",
        "p": 7600
       },
       {
        "n": "Light",
-       "d": "Café con leche o té, 2 tostadas de pan integral y 2 dips",
+       "d": "Café doble o infusión, 2 tostadas de pan integral y 2 dips (manteca, queso, mermelada o dulce de leche)",
        "p": 7600
       },
       {
        "n": "Americano",
-       "d": "Café con leche o té, 2 tostadas y huevo revuelto con jamón y queso",
+       "d": "Café doble o infusión, 2 tostadas y huevo revuelto con jamón y queso",
        "p": 11200
       },
       {
@@ -803,10 +797,6 @@
        "p": 4200
       },
       {
-       "n": "Vaso de yogurt",
-       "p": 4200
-      },
-      {
        "n": "Submarino",
        "p": 5300
       },
@@ -839,21 +829,21 @@
       },
       {
        "n": "Brownie de chocolate con almendras",
-       "p": 7500
+       "p": 8500
       },
       {
        "n": "Lemonies con frutos rojos",
-       "p": 7500
+       "p": 9500
       },
       {
        "n": "Mini tarta",
        "d": "De jueves a domingo",
-       "p": 8000
+       "p": 10500
       },
       {
        "n": "Torta especial",
        "d": "De jueves a domingo",
-       "p": 7500
+       "p": 9500
       },
       {
        "n": "Cookie",
@@ -944,7 +934,7 @@
       },
       {
        "n": "Manteca, queso crema, mermelada o dulce de leche",
-       "p": 1000,
+       "p": 1500,
        "x": 1
       }
      ]
@@ -968,7 +958,7 @@
       },
       {
        "n": "Clásico",
-       "d": "Café con leche o té con 2 tostadas de trigo sarraceno, harina de arroz y fécula de mandioca, y 2 dips",
+       "d": "Café con leche o té con 2 tostadas de trigo sarraceno, harina de arroz y fécula de maíz, y 2 dips",
        "p": 8400,
        "b": [
         "alt"
@@ -1007,31 +997,32 @@
       {
        "n": "Gaseosas 500 cc",
        "d": "Pepsi, Pepsi Black, 7up, Mirinda",
-       "p": 4200
+       "p": 4800
       },
       {
        "n": "Gaseosas 269 cc",
        "d": "Paso de los Toros pomelo / tónica",
-       "p": 3600
+       "p": 4500
       },
       {
        "n": "Eco de los Andes 500 cc",
        "d": "Con y sin gas",
-       "p": 4200
+       "p": 4800
       },
       {
        "n": "Jugo de naranja exprimido",
        "d": "Natural",
-       "p": 4900
+       "p": 5500
       },
       {
        "n": "Limonada 1 L",
-       "p": 7500
+       "p": 8500,
+       "d": "Limón, menta y jengibre"
       },
       {
        "n": "Limonada 500 cc",
        "d": "Limón, menta y jengibre",
-       "p": 4400
+       "p": 4800
       }
      ]
     },
@@ -1041,7 +1032,7 @@
      "items": [
       {
        "n": "Stella Artois chopp 500 cc",
-       "p": 6500
+       "p": 7000
       },
       {
        "n": "Stella Artois chopp 330 cc",
@@ -1049,34 +1040,34 @@
       },
       {
        "n": "Stella Artois 1 L",
-       "p": 9900
+       "p": 14000
       },
       {
        "n": "Stella Artois 473 cc",
-       "p": 5900
+       "p": 6500
       },
       {
        "n": "Andes Origen 1 L",
        "d": "Roja, IPA o rubia",
-       "p": 9500
+       "p": 12000
       },
       {
        "n": "Andes Origen 473 cc",
        "d": "Roja, IPA o rubia",
-       "p": 5500
+       "p": 6000
       },
       {
        "n": "Corona 710 cc",
-       "p": 11000
+       "p": 12000
       },
       {
        "n": "Corona 330 cc",
-       "p": 6000
+       "p": 7000
       },
       {
        "n": "Sin alcohol",
-       "d": "Corona 330 cc o Stella Artois 473 cc",
-       "p": 6000
+       "d": "Corona 330 cc o Stella Artois 330 cc",
+       "p": 7500
       }
      ],
      "imagen": {
@@ -1093,19 +1084,19 @@
      "items": [
       {
        "n": "Ala Colorada Cabernet Franc",
-       "p": 26000
+       "p": 30000
       },
       {
        "n": "Las Perdices Reserva Malbec",
-       "p": 22000
+       "p": 25000
       },
       {
        "n": "Las Perdices Malbec",
-       "p": 17000
+       "p": 20000
       },
       {
        "n": "Las Perdices Cabernet Sauvignon",
-       "p": 17000
+       "p": 20000
       },
       {
        "n": "Las Perdices Red Blend",
@@ -1113,19 +1104,19 @@
       },
       {
        "n": "Emilia Malbec",
-       "p": 16500
+       "p": 19000
       },
       {
        "n": "Killka Malbec",
-       "p": 17000
+       "p": 19000
       },
       {
        "n": "Partridge Malbec",
-       "p": 15000
+       "p": 16000
       },
       {
        "n": "Copa de vino Las Perdices Malbec",
-       "p": 5300,
+       "p": 6000,
        "x": 1
       }
      ]
@@ -1137,39 +1128,39 @@
      "items": [
       {
        "n": "Las Perdices Riesling",
-       "p": 26000
+       "p": 30000
       },
       {
        "n": "Las Perdices Torrontés",
-       "p": 17000
+       "p": 20000
       },
       {
        "n": "Las Perdices Torrontés Dulce",
-       "p": 17000
+       "p": 20000
       },
       {
        "n": "Emilia Dulce Natural",
-       "p": 16500
+       "p": 19000
       },
       {
        "n": "Partridge Chardonnay Viognier",
-       "p": 15000
+       "p": 16000
       },
       {
        "n": "Las Perdices Sauvignon Blanc",
-       "p": 17000
+       "p": 20000
       },
       {
        "n": "Killka Sauvignon Blanc",
-       "p": 17000
+       "p": 19000
       },
       {
        "n": "Partridge Chardonnay",
-       "p": 15000
+       "p": 16000
       },
       {
        "n": "Copa de vino Las Perdices Chardonnay",
-       "p": 5300,
+       "p": 6000,
        "x": 1
       }
      ]
@@ -1180,16 +1171,16 @@
      "chip": "Rosados",
      "items": [
       {
-       "n": "Finca Flichman Rosé",
-       "p": 14000
+       "n": "HJ Fabre Malbec Rosé",
+       "p": 22000
       },
       {
        "n": "Partridge Malbec Rosado Dulce",
-       "p": 12000
+       "p": 16000
       },
       {
        "n": "Salentein Rosé",
-       "p": 21000
+       "p": 32000
       }
      ]
     },
@@ -1199,19 +1190,19 @@
      "items": [
       {
        "n": "Barón B",
-       "p": 40000
+       "p": 49500
       },
       {
        "n": "Chandon Extra Brut",
-       "p": 30000
+       "p": 38000
       },
       {
        "n": "Nieto Senetiner Brut Nature",
-       "p": 30000
+       "p": 28000
       },
       {
-       "n": "Las Perdices Extra Brut",
-       "p": 24000
+       "n": "Las Perdices Brut Nature",
+       "p": 28000
       },
       {
        "n": "Callia Extra Brut",
@@ -1227,70 +1218,70 @@
       {
        "n": "Aperol Spritz",
        "d": "Aperol, espumante extra brut, soda y rodaja de naranja",
-       "p": 8800
+       "p": 9500
       },
       {
        "n": "Negroni Perfetto",
        "d": "Vermut Antica Formula, Campari, gin Bombay y rodaja de naranja",
-       "p": 13200
+       "p": 14500
       },
       {
        "n": "Blu Negroni",
        "d": "Gin Spirito Blu, vermut Carpano Rosso, Campari y rodaja de naranja",
-       "p": 8800
+       "p": 9500
       },
       {
        "n": "Carpano Orange",
        "d": "Vermut Carpano Rosso, soda y rodaja de naranja",
-       "p": 7000
+       "p": 8500
       },
       {
        "n": "Carpano Bianco Tonic",
        "d": "Vermut Carpano Bianco, agua tónica y rodaja de limón",
-       "p": 7000
+       "p": 8500
       },
       {
        "n": "Campari Orange",
        "d": "Campari, jugo de naranja y rodaja de naranja",
-       "p": 7500
+       "p": 8500
       },
       {
        "n": "Campari Tonic",
        "d": "Campari, agua tónica y rodaja de limón",
-       "p": 7000
+       "p": 8500
       },
       {
        "n": "Mimosa",
        "d": "Espumante con jugo de naranja",
-       "p": 6500
+       "p": 8500
       },
       {
        "n": "Fernet Branca con cola",
-       "p": 7700
+       "p": 8500
       },
       {
        "n": "Fernet Brancamenta y soda",
        "d": "Ricetta italiana",
-       "p": 7700
+       "p": 8500
       },
       {
        "n": "Gin Spirito Blu",
        "d": "Con agua tónica",
-       "p": 7700
+       "p": 8500
       },
       {
        "n": "Gin tonic Beefeater",
        "d": "Con agua tónica",
-       "p": 8800
+       "p": 9800
       },
       {
        "n": "Gin tonic Bombay",
        "d": "Con agua tónica",
-       "p": 11000
+       "p": 12000
       },
       {
        "n": "Fernet Branca medida",
-       "p": 3300,
+       "p": 5000,
        "x": 1
       }
      ],
@@ -1312,15 +1303,15 @@
       },
       {
        "n": "Johnnie Walker Black Label",
-       "p": 13000
+       "p": 14500
       },
       {
        "n": "Johnnie Walker Red Label",
-       "p": 9900
+       "p": 11500
       },
       {
        "n": "Baileys",
-       "p": 9900
+       "p": 12000
       }
      ]
     },
@@ -1331,16 +1322,15 @@
      "items": [
       {
        "n": "Dip de queso saborizado",
-       "p": 7000
+       "p": 8000
       },
       {
        "n": "Dip de maní",
-       "p": 500,
-       "todo": "confirmar precio"
+       "p": 1000
       },
       {
        "n": "Dip de aceitunas",
-       "p": 3000
+       "p": 4000
       }
      ]
     }
@@ -1361,41 +1351,46 @@
       {
        "n": "Tiramisú fatto in casa",
        "d": "Con chocolate amargo y un toque de Borghetti",
-       "p": 10000,
+       "p": 12000,
        "star": "cafe"
       },
       {
        "n": "Cannoli con crema suave de pistacho",
        "d": "Con frutos secos y frutos rojos",
-       "p": 11000
+       "p": 13000
       },
       {
-       "n": "Semifreddo de limón",
-       "d": "Con crumble de coco y ganache de chocolate",
-       "p": 9500
+       "n": "Semifreddo de Baileys",
+       "d": "Con praliné de frutos secos y ganache de chocolate",
+       "p": 12000
       },
       {
        "n": "Cheesecake New York",
        "d": "Horneado, con frutos rojos y ralladura de limón",
-       "p": 9500
+       "p": 12000
       },
       {
        "n": "Mousse al cioccolato",
        "d": "Con praliné de frutos secos y cítricos confitados",
-       "p": 9500
+       "p": 12000
       },
       {
        "n": "Queso y dulce",
-       "p": 7500
+       "p": 9000
       },
       {
        "n": "Flan casero",
-       "p": 7500
+       "p": 9000,
+       "d": "Con dulce de leche y crema"
       },
       {
-       "n": "Sorbete",
+       "n": "Insalata di frutta",
+       "p": 9000
+      },
+      {
+       "n": "Helado",
        "d": "Chocolate, dulce de leche, limón o mascarpone",
-       "p": 7500
+       "p": 9000
       }
      ]
     }
@@ -1439,19 +1434,19 @@
       },
       {
        "n": "Cebolla blanqueada / pesto de albahaca / tomate fresco",
-       "p": 2100,
+       "p": 2500,
        "unit": "c/u",
        "x": 1
       },
       {
        "n": "Provolone y hongos / triquesa / rúcula y queso gruyere / rúcula y jamón crudo",
-       "p": 3200,
+       "p": 3500,
        "unit": "c/u",
        "x": 1
       },
       {
        "n": "Langostinos / frutti di mare",
-       "p": 4300,
+       "p": 4500,
        "unit": "c/u",
        "x": 1
       }
@@ -1492,7 +1487,7 @@
       },
       {
        "n": "Clásico",
-       "d": "Café con leche o té con 2 tostadas de trigo sarraceno, harina de arroz y fécula de mandioca, y 2 dips",
+       "d": "Café con leche o té con 2 tostadas de trigo sarraceno, harina de arroz y fécula de maíz, y 2 dips",
        "p": 8400,
        "b": [
         "alt"

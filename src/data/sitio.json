@@ -20,7 +20,7 @@
     {
       "slug": "parla",
       "nombre": "Parla",
-      "direccion": null,
+      "direccion": "Bv. Mugnaini 751",
       "telefono": "3585 480005",
       "horarios": "Lunes a viernes de 8 a 00 h",
       "horariosPendiente": true,
@@ -31,8 +31,8 @@
     {
       "slug": "parla-oeste",
       "nombre": "Parla Oeste",
-      "direccion": null,
-      "telefono": null,
+      "direccion": "Diag. Cervantes 357",
+      "telefono": "3585 727282",
       "horarios": null,
       "horariosPendiente": true,
       "maps": null,
