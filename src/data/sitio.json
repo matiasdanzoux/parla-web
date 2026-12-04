@@ -23,8 +23,8 @@
       "whatsapp": "543585480005",
       "horarios": "Lunes a viernes de 8 a 00 h",
       "horariosPendiente": true,
-      "maps": null,
-      "fichaGoogle": null,
+      "maps": "https://maps.app.goo.gl/ZzjVxFJfjdSkwoEc7",
+      "fichaGoogle": "https://maps.app.goo.gl/ZzjVxFJfjdSkwoEc7",
       "texto": "La casa de Parla en Río Cuarto: pizzas hechas a mano, cocina italiana y cafetería desde la mañana."
     },
     {
@@ -35,8 +35,8 @@
       "whatsapp": "543585727282",
       "horarios": null,
       "horariosPendiente": true,
-      "maps": null,
-      "fichaGoogle": null,
+      "maps": "https://maps.app.goo.gl/KsLtE6y6SQGsDRKN6",
+      "fichaGoogle": "https://maps.app.goo.gl/KsLtE6y6SQGsDRKN6",
       "texto": "La segunda casa de Parla, en el oeste de Río Cuarto."
     }
   ],
