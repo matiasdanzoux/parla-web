@@ -1,8 +1,9 @@
 ---
 /* Foto de la carta: las fotos ilustran algunas secciones, no todas.
-   Si no hay foto (o el src no es local, /img/...), no se muestra nada. */
+   Si no hay foto (o el src no es local, /img/...), no se muestra nada.
+   `posicion` (opcional, ej. "50% 20%"): qué parte de la foto se ve cuando el recorte es más apaisado (escritorio). */
 interface Props {
-  foto?: { src: string; alt: string; ancho: number; alto: number } | null;
+  foto?: { src: string; alt: string; ancho: number; alto: number; posicion?: string } | null;
   clase?: string;
   prioridad?: boolean;
 }
@@ -16,6 +17,7 @@ const local = foto?.src?.startsWith("/");
     alt={foto!.alt}
     width={foto!.ancho}
     height={foto!.alto}
+    style={foto!.posicion ? `object-position:${foto!.posicion}` : undefined}
     loading={prioridad ? "eager" : "lazy"}
     fetchpriority={prioridad ? "high" : undefined}
     decoding="async"

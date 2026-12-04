@@ -691,7 +691,8 @@
     "src": "/img/pasta-al-horno-y-vino.webp",
     "alt": "Pasta gratinada al horno con una copa y un vino tinto en una mesa de Parla, Río Cuarto",
     "ancho": 1600,
-    "alto": 900
+    "alto": 900,
+    "posicion": "50% 90%"
    }
   },
   {
@@ -1072,7 +1073,8 @@
       "src": "/img/cerveza-y-focaccia.webp",
       "alt": "Cerveza y focaccia rellena en una mesa de Parla, Río Cuarto",
       "ancho": 1600,
-      "alto": 900
+      "alto": 900,
+      "posicion": "50% 85%"
      }
     },
     {
@@ -1287,7 +1289,8 @@
       "src": "/img/gin-tonic-y-bruschettas.webp",
       "alt": "Gin tonic con rodaja de naranja en Parla, Río Cuarto",
       "ancho": 1600,
-      "alto": 900
+      "alto": 900,
+      "posicion": "50% 75%"
      }
     },
     {
