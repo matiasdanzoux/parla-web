@@ -16,7 +16,7 @@ npm run build      # genera dist/
 | Archivo | Para qué |
 |---|---|
 | `src/data/carta.json` | Toda la carta: categorías, secciones, platos, precios, avisos y fotos. |
-| `src/data/sitio.json` | Locales (dirección, horarios, teléfono, Maps), WhatsApp de reservas, novedades de la home, grupo, crédito de agencia. `null` = dato pendiente. |
+| `src/data/sitio.json` | Locales (dirección, horarios, teléfono, Maps), WhatsApp de reservas de cada local, novedades de la home, grupo, crédito de agencia. `null` = dato pendiente. |
 | `src/pages/[categoria].astro` | Páginas de la carta: `/pizzas`, `/cocina`, `/cafeteria`, `/bebidas`, `/postres`, `/harinas-alternativas`. |
 | `src/pages/locales/[local].astro` | `/locales/parla` y `/locales/parla-oeste`, con JSON-LD `Restaurant`. |
 | `src/components/Foto.astro` | Muestra la foto local (`/img/...`) con su ancho y alto. Las fotos ilustran algunas secciones, no todas: sin foto no se muestra nada. |

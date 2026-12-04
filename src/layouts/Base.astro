@@ -30,9 +30,8 @@ const navEscritorio = [
 const kickerMenu = (c) => (c.slug === "harinas-alternativas" ? "Y keto" : c.kicker.split(" · ")[0]);
 // Datos que necesita el script del navegador (reservas, cómo llegar, novedades)
 const datosCliente = {
-  wa: sitio.whatsappReservas,
   mensaje: sitio.mensajeReserva,
-  locales: sitio.locales.map((l) => ({ slug: l.slug, nombre: l.nombre, telefono: l.telefono, maps: l.maps })),
+  locales: sitio.locales.map((l) => ({ slug: l.slug, nombre: l.nombre, telefono: l.telefono, wa: l.whatsapp, maps: l.maps })),
 };
 ---
 <!doctype html>

@@ -10,8 +10,6 @@
   "sello": "/assets/pa.svg",
   "instagram": { "usuario": "parlarestaurante", "url": "https://instagram.com/parlarestaurante" },
 
-  "whatsappReservas": "543585480005",
-  "whatsappReservasPendiente": "¿Un solo WhatsApp de reservas o uno por local?",
   "mensajeReserva": "¡Hola Parla! Quiero reservar una mesa en {local} para __ personas, el día __ a las __",
 
   "horarioCafe": "8:00 a 12:30 y 16:00 a 20:30",
@@ -22,6 +20,7 @@
       "nombre": "Parla",
       "direccion": "Bv. Mugnaini 751",
       "telefono": "3585 480005",
+      "whatsapp": "543585480005",
       "horarios": "Lunes a viernes de 8 a 00 h",
       "horariosPendiente": true,
       "maps": null,
@@ -33,6 +32,7 @@
       "nombre": "Parla Oeste",
       "direccion": "Diag. Cervantes 357",
       "telefono": "3585 727282",
+      "whatsapp": "543585727282",
       "horarios": null,
       "horariosPendiente": true,
       "maps": null,

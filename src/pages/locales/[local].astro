@@ -30,7 +30,7 @@ const jsonld = {
   ...(l.telefono ? { telephone: "+54 " + l.telefono } : {}),
   ...(l.fichaGoogle ? { sameAs: [l.fichaGoogle, sitio.instagram.url] } : { sameAs: [sitio.instagram.url] }),
 };
-const wa = linkWhatsappServidor(sitio.whatsappReservas, sitio.mensajeReserva, l.nombre, `locales/${l.slug}`);
+const wa = linkWhatsappServidor(l.whatsapp, sitio.mensajeReserva, l.nombre, `locales/${l.slug}`);
 const otro = sitio.locales.find((x) => x.slug !== l.slug);
 ---
 <Base

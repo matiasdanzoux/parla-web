@@ -38,7 +38,7 @@ function openLocales(modo) {
   $("#sedes").innerHTML = datos.locales
     .map((l) => {
       if (reservar) {
-        const href = linkWhatsapp(datos.wa, datos.mensaje, l.nombre);
+        const href = linkWhatsapp(l.wa, datos.mensaje, l.nombre);
         return `<a class="btn sede" href="${href}" target="_blank" rel="noopener" data-wa data-local="${l.slug}">${ICO_WA}<span class="btn-title">${l.nombre}</span><span class="btn-sub">Por WhatsApp</span></a>`;
       }
       return `<a class="btn sede" href="/locales/${l.slug}">${ICO_PIN}<span class="btn-title">${l.nombre}</span><span class="btn-sub">Ver dirección y horarios →</span></a>`;
